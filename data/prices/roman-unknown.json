@@ -8,8 +8,8 @@
   "ruler_rarity": null,
   "denomination": "Unknown",
   "metal": "bronze",
-  "sale_count": 3542,
-  "realized_count": 3542,
+  "sale_count": 3550,
+  "realized_count": 3550,
   "fixed_price_count": 0,
   "ngc_verified_count": 0,
   "price_range_usd": {
@@ -17,14 +17,14 @@
     "max": 312000.0
   },
   "median_price_usd": 192.0,
-  "last_sale_date": "2026-11-18",
+  "last_sale_date": "2026-11-28",
   "grade_distribution": {
     "F": 418,
-    "MS": 791,
+    "MS": 795,
     "G": 22,
     "XF": 671,
-    "AU": 925,
-    "VF": 669,
+    "AU": 928,
+    "VF": 670,
     "P": 12,
     "VG": 34
   },
@@ -3537,6 +3537,39 @@
       }
     },
     {
+      "id": "sixbid-3b1ae81c6471",
+      "source": "sixbid",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.sixbid.com/en/coinsnb/14276/germany-coins-free-city/12682121/germany-free-city-of-augsburg",
+      "title": "Germany Free city of Augsburg Holy Roman Empire 1626 1 Thaler Silver Augsburg Mint 29.2g NGC MS 62  KM 27 Dav CCT 5024",
+      "description": "Coins Numismatic Barcelona | ['E-Auction 69']",
+      "hammer_price_usd": 2202.8,
+      "currency_original": "USD",
+      "price_original": 2202.8,
+      "buyers_premium_included": false,
+      "sale_date": "2026-11-26",
+      "image_url": null,
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "MS",
+        "grade_numeric": 62,
+        "strike_score": null,
+        "surface_score": null,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": null,
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
       "id": "sixbid-039d178349d4",
       "source": "sixbid",
       "listing_type": "auction_realized",
@@ -4032,6 +4065,39 @@
       }
     },
     {
+      "id": "sixbid-ea48d1be5078",
+      "source": "sixbid",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.sixbid.com/en/mdc-monaco/14202/empire-romain-roman/12604674/ngc-ch-vf-3-5-4-5",
+      "title": "NGC Ch VF 3/5 4/5 <br> EMPIRE ROMAIN - ROMAN<br>Postume (260-269). Double sesterce ND (261), Lyon.<br>RIC.143 - Bastien 87 ; Bronze - 20,21 g - 33 mm - 10 h<br>NGC Ch VF 3/5 4/5 (8556138-001). <br>Frappe faible au revers. Superbe portrait. TTB \u00e0 Superbe.",
+      "description": "MDC Monaco | ['Auction 20']",
+      "hammer_price_usd": 111.65,
+      "currency_original": "USD",
+      "price_original": 111.65,
+      "buyers_premium_included": false,
+      "sale_date": "2026-11-28",
+      "image_url": null,
+      "ngc": {
+        "verified": false,
+        "cert_number": "8556138-001",
+        "grade": "VF",
+        "grade_numeric": 3,
+        "strike_score": 3,
+        "surface_score": 4,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": "https://www.ngccoin.com/certlookup/8556138001/",
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": null,
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
       "id": "sixbid-56af7f5f7d32",
       "source": "sixbid",
       "listing_type": "auction_realized",
@@ -4362,6 +4428,39 @@
       }
     },
     {
+      "id": "sixbid-040bd65f66ac",
+      "source": "sixbid",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.sixbid.com/en/coinsnb/14276/germany-coins-duchy-of/12682164/netherlands-duchy-of-guelders-holy",
+      "title": "Netherlands Duchy of Guelders Holy Roman Empire 1492 - 1538 Gulden - Charles of Egmont Gold (.771) Nijmegen Mint 3.13g NGC AU 50  Fr 68 Delmonte G 620 vdCh 2 15.9",
+      "description": "Coins Numismatic Barcelona | ['E-Auction 69']",
+      "hammer_price_usd": 1101.4,
+      "currency_original": "USD",
+      "price_original": 1101.4,
+      "buyers_premium_included": false,
+      "sale_date": "2026-11-26",
+      "image_url": null,
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "AU",
+        "grade_numeric": 50,
+        "strike_score": null,
+        "surface_score": null,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": null,
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
       "id": "sixbid-355aec40558b",
       "source": "sixbid",
       "listing_type": "auction_realized",
@@ -4412,6 +4511,39 @@
         "cert_number": null,
         "grade": "MS",
         "grade_numeric": null,
+        "strike_score": null,
+        "surface_score": null,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": null,
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "sixbid-d452d2e44c8d",
+      "source": "sixbid",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.sixbid.com/en/coinsnb/14276/germany-coins-county-of/12682106/austria-county-of-tyrol-archduchy",
+      "title": "Austria County of Tyrol Archduchy of Austria Holy Roman Empire 1736 1 Thaler - Charles VI Wonderful patina Silver (.875) Hall, Tyrol Mint 28.6g NGC MS 62 KM 1639.1 MT 857",
+      "description": "Coins Numismatic Barcelona | ['E-Auction 69']",
+      "hammer_price_usd": 1541.96,
+      "currency_original": "USD",
+      "price_original": 1541.96,
+      "buyers_premium_included": false,
+      "sale_date": "2026-11-26",
+      "image_url": null,
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "MS",
+        "grade_numeric": 62,
         "strike_score": null,
         "surface_score": null,
         "details_grade": null,
@@ -4544,6 +4676,72 @@
         "cert_number": null,
         "grade": "AU",
         "grade_numeric": 55,
+        "strike_score": null,
+        "surface_score": null,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": null,
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "sixbid-d50a9c2d4e3f",
+      "source": "sixbid",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.sixbid.com/en/coinsnb/14276/germany-coins-county-of/12682101/austria-county-of-tyrol-archduchy",
+      "title": "Austria County of Tyrol Archduchy of Austria Holy Roman Empire 1577 - 1595 1 Thaler - Ferdinand II Original luster Silver (.875) Hall, Tyrol Mint 29g NGC MS 63  MT 266-272 Dav EC I 8097",
+      "description": "Coins Numismatic Barcelona | ['E-Auction 69']",
+      "hammer_price_usd": 1101.4,
+      "currency_original": "USD",
+      "price_original": 1101.4,
+      "buyers_premium_included": false,
+      "sale_date": "2026-11-26",
+      "image_url": null,
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "MS",
+        "grade_numeric": 63,
+        "strike_score": null,
+        "surface_score": null,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": null,
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "sixbid-f622aef17a09",
+      "source": "sixbid",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.sixbid.com/en/coinsnb/14276/germany-coins-county-of/12682103/austria-county-of-tyrol-archduchy",
+      "title": "Austria County of Tyrol Archduchy of Austria Holy Roman Empire 1646 2 Thalers - Ferdinand Karl Slight patina Silver Hall, Tyrol Mint 57.33g NGC AU 53  KM 934 MT 502 Dav EC II 3363",
+      "description": "Coins Numismatic Barcelona | ['E-Auction 69']",
+      "hammer_price_usd": 1982.52,
+      "currency_original": "USD",
+      "price_original": 1982.52,
+      "buyers_premium_included": false,
+      "sale_date": "2026-11-26",
+      "image_url": null,
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "AU",
+        "grade_numeric": 53,
         "strike_score": null,
         "surface_score": null,
         "details_grade": null,
@@ -4811,6 +5009,39 @@
         "strike_score": null,
         "surface_score": null,
         "details_grade": "Scratche",
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": null,
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "sixbid-89e1de7c31b6",
+      "source": "sixbid",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.sixbid.com/en/coinsnb/14276/germany-coins-duchy-of/12682117/germany-duchy-of-schleswig-holstein-gottorp-holy",
+      "title": "Germany Duchy of Schleswig-Holstein-Gottorp Holy Roman Empire 1753 S P 1 Thaler - Charles Peter Ulrich (Albertustaler) Very Rare Silver Mannheim Mint 27.98g NGC MS 63  KM 226 Dav EC III 1353 Diakov 46 Uzd 4929 Bit 61",
+      "description": "Coins Numismatic Barcelona | ['E-Auction 69']",
+      "hammer_price_usd": 27535.0,
+      "currency_original": "USD",
+      "price_original": 27535.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-11-26",
+      "image_url": null,
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "MS",
+        "grade_numeric": 63,
+        "strike_score": null,
+        "surface_score": null,
+        "details_grade": null,
         "fine_style": false,
         "certification_url": null,
         "grading_service": "ngc"
@@ -6464,6 +6695,39 @@
         "fine_style": false,
         "certification_url": null,
         "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": null,
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "sixbid-f2fd828561df",
+      "source": "sixbid",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.sixbid.com/en/coinsnb/14276/germany-coins-electorate-of/12682119/germany-electorate-of-hesse-cassel-holy",
+      "title": "Germany Electorate of Hesse-Cassel Holy Roman Empire 1636 LH 1 Thaler - William V \"Light rainbow-toned patina. The lion motif is rendered in bold, deep relief, and every detail across the coin is sharply defined. A truly rare state of preservation \u2014 NGC records show only one example graded higher.\" Silver Kassel Mint 29.15g PCGS AU 55  Dav 6755",
+      "description": "Coins Numismatic Barcelona | ['E-Auction 69']",
+      "hammer_price_usd": 1652.1,
+      "currency_original": "USD",
+      "price_original": 1652.1,
+      "buyers_premium_included": false,
+      "sale_date": "2026-11-26",
+      "image_url": null,
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "AU",
+        "grade_numeric": 55,
+        "strike_score": null,
+        "surface_score": null,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "pcgs"
       },
       "metadata": {
         "mint": null,
