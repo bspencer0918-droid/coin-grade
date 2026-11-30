@@ -17,7 +17,7 @@
     "max": 40800.0
   },
   "median_price_usd": 170.0,
-  "last_sale_date": "2026-11-29",
+  "last_sale_date": "2026-11-30",
   "grade_distribution": {
     "XF": 237,
     "AU": 327,
@@ -49,7 +49,7 @@
       "currency_original": "USD",
       "price_original": 1600.0,
       "buyers_premium_included": false,
-      "sale_date": "2026-11-29",
+      "sale_date": "2026-11-30",
       "image_url": null,
       "ngc": {
         "verified": false,
@@ -82,7 +82,7 @@
       "currency_original": "USD",
       "price_original": 1100.0,
       "buyers_premium_included": false,
-      "sale_date": "2026-11-29",
+      "sale_date": "2026-11-30",
       "image_url": null,
       "ngc": {
         "verified": false,
@@ -851,6 +851,105 @@
         "strike_score": null,
         "surface_score": null,
         "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": null,
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "sixbid-11539e4707f8",
+      "source": "sixbid",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.sixbid.com/en/heritage-auctions-inc/14200/ancients-greek/12602905/ancients-parthian-kingdom-vardanes",
+      "title": "Ancients <br> PARTHIAN KINGDOM. Vardanes I (ca. AD 38-46). AR drachm (21mm, 3.73 gm, 1h). NGC XF, brushed. Ecbatana. Bust of Vardanes I left with short pointed beard, wearing double banded diadem with double loop, spiral torque, ear-ring visible, dotted border / Archer (Arsaces I) enthroned right, monogram with pellet below bow. Sellwood 64.31. Shore 353.  From the Khanum Jan Collection   HID05401242017  \u00a9 2026 Heritage Auctions | All Rights Reserved www.HA.com/TexasAuctioneerLicenseNotice",
+      "description": "Heritage Auctions, Inc. | ['Auction #61670']",
+      "hammer_price_usd": 159.0,
+      "currency_original": "USD",
+      "price_original": 159.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-11-16",
+      "image_url": null,
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "XF",
+        "grade_numeric": null,
+        "strike_score": null,
+        "surface_score": null,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": null,
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "sixbid-ee06119c4a4b",
+      "source": "sixbid",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.sixbid.com/en/heritage-auctions-inc/14200/ancients-greek/12602903/ancients-parthian-kingdom-phraataces",
+      "title": "Ancients <br> PARTHIAN KINGDOM. Phraataces and Musa (2 BC-AD 4). AR drachm (21mm, 12h). NGC Choice VF, brushed. Ecbatana mint. Draped, diademed bust of Phraataces left, wearing spiral torques; Nikes to either side bearing wreaths / \u0398\u0395\u0391\u03a3\u039f\u03a5 \u03a1\u0391\u039d\u0399\u0391\u03a3-\u039c\u039f\u03a5\u03a3\u0397\u03a3 \u0392\u0391\u03a3\u0399\u039b\u0399\u03a3\u03a3\u0397\u03a3, draped, crowned portrait bust of Queen Musa left, AT monogram below chin. Sellwood 58.6. Sunrise 404. Shore 324.  From the Khanum Jan Collection.   HID05401242017  \u00a9 2026 Heritage Auctions | All Rights Reserved www.HA.com/TexasAuctioneerLicenseNotice",
+      "description": "Heritage Auctions, Inc. | ['Auction #61670']",
+      "hammer_price_usd": 1830.0,
+      "currency_original": "USD",
+      "price_original": 1830.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-11-16",
+      "image_url": null,
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "VF",
+        "grade_numeric": null,
+        "strike_score": null,
+        "surface_score": null,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": null,
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "sixbid-1cfcc64c1fad",
+      "source": "sixbid",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.sixbid.com/en/heritage-auctions-inc/14200/ancients-greek/12602908/ancients-parthian-kingdom-meherdates",
+      "title": "Ancients <br> PARTHIAN KINGDOM. Meherdates, usurper (AD 49-50). AR drachm (21mm, 1h). NGC VF, scratches. Ecbatana. Facing bust, wearing tiara; stars and pellets flanking / Blundered legend, archer (Arsaces I) enthroned right; AT monogram with pellet below bow to right. Sellwood 67.1 (Vonones II). Shore 368 (Vonones II). Sunrise 417-418. Holder notes this is also attributed to Vonones II.  From the Khanum Jan Collection.   HID05401242017  \u00a9 2026 Heritage Auctions | All Rights Reserved www.HA.com/TexasAuctioneerLicenseNotice",
+      "description": "Heritage Auctions, Inc. | ['Auction #61670']",
+      "hammer_price_usd": 159.0,
+      "currency_original": "USD",
+      "price_original": 159.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-11-16",
+      "image_url": null,
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "VF",
+        "grade_numeric": null,
+        "strike_score": null,
+        "surface_score": null,
+        "details_grade": "Scratche",
         "fine_style": false,
         "certification_url": null,
         "grading_service": "ngc"
@@ -4421,105 +4520,6 @@
       },
       "metadata": {
         "mint": "",
-        "weight_g": null,
-        "diameter_mm": null,
-        "obverse_desc": null,
-        "reverse_desc": null
-      }
-    },
-    {
-      "id": "sixbid-11539e4707f8",
-      "source": "sixbid",
-      "listing_type": "auction_realized",
-      "lot_url": "https://www.sixbid.com/en/heritage-auctions-inc/14200/ancients-greek/12602905/ancients-parthian-kingdom-vardanes",
-      "title": "Ancients <br> PARTHIAN KINGDOM. Vardanes I (ca. AD 38-46). AR drachm (21mm, 3.73 gm, 1h). NGC XF, brushed. Ecbatana. Bust of Vardanes I left with short pointed beard, wearing double banded diadem with double loop, spiral torque, ear-ring visible, dotted border / Archer (Arsaces I) enthroned right, monogram with pellet below bow. Sellwood 64.31. Shore 353.  From the Khanum Jan Collection   HID05401242017  \u00a9 2026 Heritage Auctions | All Rights Reserved www.HA.com/TexasAuctioneerLicenseNotice",
-      "description": "Heritage Auctions, Inc. | ['Auction #61670']",
-      "hammer_price_usd": 159.0,
-      "currency_original": "USD",
-      "price_original": 159.0,
-      "buyers_premium_included": false,
-      "sale_date": "2026-11-16",
-      "image_url": null,
-      "ngc": {
-        "verified": false,
-        "cert_number": null,
-        "grade": "XF",
-        "grade_numeric": null,
-        "strike_score": null,
-        "surface_score": null,
-        "details_grade": null,
-        "fine_style": false,
-        "certification_url": null,
-        "grading_service": "ngc"
-      },
-      "metadata": {
-        "mint": null,
-        "weight_g": null,
-        "diameter_mm": null,
-        "obverse_desc": null,
-        "reverse_desc": null
-      }
-    },
-    {
-      "id": "sixbid-ee06119c4a4b",
-      "source": "sixbid",
-      "listing_type": "auction_realized",
-      "lot_url": "https://www.sixbid.com/en/heritage-auctions-inc/14200/ancients-greek/12602903/ancients-parthian-kingdom-phraataces",
-      "title": "Ancients <br> PARTHIAN KINGDOM. Phraataces and Musa (2 BC-AD 4). AR drachm (21mm, 12h). NGC Choice VF, brushed. Ecbatana mint. Draped, diademed bust of Phraataces left, wearing spiral torques; Nikes to either side bearing wreaths / \u0398\u0395\u0391\u03a3\u039f\u03a5 \u03a1\u0391\u039d\u0399\u0391\u03a3-\u039c\u039f\u03a5\u03a3\u0397\u03a3 \u0392\u0391\u03a3\u0399\u039b\u0399\u03a3\u03a3\u0397\u03a3, draped, crowned portrait bust of Queen Musa left, AT monogram below chin. Sellwood 58.6. Sunrise 404. Shore 324.  From the Khanum Jan Collection.   HID05401242017  \u00a9 2026 Heritage Auctions | All Rights Reserved www.HA.com/TexasAuctioneerLicenseNotice",
-      "description": "Heritage Auctions, Inc. | ['Auction #61670']",
-      "hammer_price_usd": 1830.0,
-      "currency_original": "USD",
-      "price_original": 1830.0,
-      "buyers_premium_included": false,
-      "sale_date": "2026-11-16",
-      "image_url": null,
-      "ngc": {
-        "verified": false,
-        "cert_number": null,
-        "grade": "VF",
-        "grade_numeric": null,
-        "strike_score": null,
-        "surface_score": null,
-        "details_grade": null,
-        "fine_style": false,
-        "certification_url": null,
-        "grading_service": "ngc"
-      },
-      "metadata": {
-        "mint": null,
-        "weight_g": null,
-        "diameter_mm": null,
-        "obverse_desc": null,
-        "reverse_desc": null
-      }
-    },
-    {
-      "id": "sixbid-1cfcc64c1fad",
-      "source": "sixbid",
-      "listing_type": "auction_realized",
-      "lot_url": "https://www.sixbid.com/en/heritage-auctions-inc/14200/ancients-greek/12602908/ancients-parthian-kingdom-meherdates",
-      "title": "Ancients <br> PARTHIAN KINGDOM. Meherdates, usurper (AD 49-50). AR drachm (21mm, 1h). NGC VF, scratches. Ecbatana. Facing bust, wearing tiara; stars and pellets flanking / Blundered legend, archer (Arsaces I) enthroned right; AT monogram with pellet below bow to right. Sellwood 67.1 (Vonones II). Shore 368 (Vonones II). Sunrise 417-418. Holder notes this is also attributed to Vonones II.  From the Khanum Jan Collection.   HID05401242017  \u00a9 2026 Heritage Auctions | All Rights Reserved www.HA.com/TexasAuctioneerLicenseNotice",
-      "description": "Heritage Auctions, Inc. | ['Auction #61670']",
-      "hammer_price_usd": 159.0,
-      "currency_original": "USD",
-      "price_original": 159.0,
-      "buyers_premium_included": false,
-      "sale_date": "2026-11-16",
-      "image_url": null,
-      "ngc": {
-        "verified": false,
-        "cert_number": null,
-        "grade": "VF",
-        "grade_numeric": null,
-        "strike_score": null,
-        "surface_score": null,
-        "details_grade": "Scratche",
-        "fine_style": false,
-        "certification_url": null,
-        "grading_service": "ngc"
-      },
-      "metadata": {
-        "mint": null,
         "weight_g": null,
         "diameter_mm": null,
         "obverse_desc": null,

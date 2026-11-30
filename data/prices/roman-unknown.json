@@ -8,8 +8,8 @@
   "ruler_rarity": null,
   "denomination": "Unknown",
   "metal": "bronze",
-  "sale_count": 3550,
-  "realized_count": 3550,
+  "sale_count": 3551,
+  "realized_count": 3551,
   "fixed_price_count": 0,
   "ngc_verified_count": 0,
   "price_range_usd": {
@@ -17,13 +17,13 @@
     "max": 312000.0
   },
   "median_price_usd": 192.0,
-  "last_sale_date": "2026-11-28",
+  "last_sale_date": "2026-11-29",
   "grade_distribution": {
     "F": 418,
     "MS": 795,
     "G": 22,
     "XF": 671,
-    "AU": 928,
+    "AU": 929,
     "VF": 670,
     "P": 12,
     "VG": 34
@@ -5009,6 +5009,39 @@
         "strike_score": null,
         "surface_score": null,
         "details_grade": "Scratche",
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": null,
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "sixbid-34e0bd9e804c",
+      "source": "sixbid",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.sixbid.com/en/pegasus-auctions/14244/germany/12641286/germany-regensburg-ferdinand-iii-silver",
+      "title": "Germany, Regensburg, Ferdinand III, Silver strike of a 2 Ducats 1636,  Montenuovo 801, ''Commemorating the coronation in Regensburg of Ferdinand III as Holy Roman Emperor'', Old cabinet toning, NGC AU58, Top Pop and single finest graded! Very Rare condition!",
+      "description": "Pegasus Auctions AB | ['Auction 14']",
+      "hammer_price_usd": 223.3,
+      "currency_original": "USD",
+      "price_original": 223.3,
+      "buyers_premium_included": false,
+      "sale_date": "2026-11-29",
+      "image_url": null,
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "AU",
+        "grade_numeric": null,
+        "strike_score": null,
+        "surface_score": null,
+        "details_grade": null,
         "fine_style": false,
         "certification_url": null,
         "grading_service": "ngc"

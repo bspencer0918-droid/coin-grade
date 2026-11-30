@@ -8,8 +8,8 @@
   "ruler_rarity": null,
   "denomination": "Unknown",
   "metal": "unknown",
-  "sale_count": 1771,
-  "realized_count": 1730,
+  "sale_count": 1776,
+  "realized_count": 1735,
   "fixed_price_count": 1,
   "ngc_verified_count": 0,
   "price_range_usd": {
@@ -17,13 +17,13 @@
     "max": 312000.0
   },
   "median_price_usd": 600.0,
-  "last_sale_date": "2026-11-29",
+  "last_sale_date": "2026-11-30",
   "grade_distribution": {
     "XF": 250,
-    "MS": 585,
+    "MS": 588,
     "P": 42,
     "VF": 369,
-    "AU": 357,
+    "AU": 359,
     "F": 110,
     "AG": 2,
     "G": 45,
@@ -8686,6 +8686,39 @@
       }
     },
     {
+      "id": "sixbid-5bab7aac352e",
+      "source": "sixbid",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.sixbid.com/en/pegasus-auctions/14244/romania/12641695/romania-essai-2-lei-1924",
+      "title": "Romania, Essai 2 Lei 1924, Poissy Mint, Copper-Nickel, Sch&St-134.8, NGC MS64",
+      "description": "Pegasus Auctions AB | ['Auction 14']",
+      "hammer_price_usd": 279.12,
+      "currency_original": "USD",
+      "price_original": 279.125,
+      "buyers_premium_included": false,
+      "sale_date": "2026-11-29",
+      "image_url": null,
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "MS",
+        "grade_numeric": null,
+        "strike_score": null,
+        "surface_score": null,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": null,
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
       "id": "sixbid-5b467754304a",
       "source": "sixbid",
       "listing_type": "auction_realized",
@@ -8818,6 +8851,105 @@
       }
     },
     {
+      "id": "sixbid-7310d367df86",
+      "source": "sixbid",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.sixbid.com/en/pegasus-auctions/14244/romania/12641693/romania-wallachia-dan-ii-ducat",
+      "title": "Romania, Wallachia, Dan II, Ducat ND (1420-1430), Silver, MBR- , NGC AU55, Top Pop and single finest graded! Very Rare!",
+      "description": "Pegasus Auctions AB | ['Auction 14']",
+      "hammer_price_usd": 167.47,
+      "currency_original": "USD",
+      "price_original": 167.475,
+      "buyers_premium_included": false,
+      "sale_date": "2026-11-29",
+      "image_url": null,
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "AU",
+        "grade_numeric": null,
+        "strike_score": null,
+        "surface_score": null,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": null,
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "sixbid-6815bf6d1d5d",
+      "source": "sixbid",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.sixbid.com/en/pegasus-auctions/14244/russia/12641961/russia-nicholas-ii-rouble-1913",
+      "title": "Russia, Nicholas II, Rouble 1913 (BC), St. Petersburg Mint, Silver, \"Romanov Dynasty\", Bitkin 336, Old cabinet toning, NGC MS64",
+      "description": "Pegasus Auctions AB | ['Auction 14']",
+      "hammer_price_usd": 1116.5,
+      "currency_original": "USD",
+      "price_original": 1116.5,
+      "buyers_premium_included": false,
+      "sale_date": "2026-11-29",
+      "image_url": null,
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "MS",
+        "grade_numeric": null,
+        "strike_score": null,
+        "surface_score": null,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": null,
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "sixbid-efc0a2bbf87a",
+      "source": "sixbid",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.sixbid.com/en/pegasus-auctions/14244/russia/12641962/russia-nicholas-ii-rouble-1913",
+      "title": "Russia, Nicholas II, Rouble 1913 (BC), St. Petersburg Mint, Silver, \"Romanov Dynasty\", Bitkin 336, Old cabinet toning, NGC AU58",
+      "description": "Pegasus Auctions AB | ['Auction 14']",
+      "hammer_price_usd": 279.12,
+      "currency_original": "USD",
+      "price_original": 279.125,
+      "buyers_premium_included": false,
+      "sale_date": "2026-11-29",
+      "image_url": null,
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "AU",
+        "grade_numeric": null,
+        "strike_score": null,
+        "surface_score": null,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": null,
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
       "id": "sixbid-edd5a26d3d6f",
       "source": "sixbid",
       "listing_type": "auction_realized",
@@ -8895,6 +9027,39 @@
       "price_original": 3238.76,
       "buyers_premium_included": false,
       "sale_date": "2026-06-14",
+      "image_url": null,
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "MS",
+        "grade_numeric": null,
+        "strike_score": null,
+        "surface_score": null,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": null,
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "sixbid-16876b26b4a4",
+      "source": "sixbid",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.sixbid.com/en/pegasus-auctions/14244/austria/12640994/austria-ferdinand-i-silver-token",
+      "title": "Austria, Ferdinand I, Silver Token 1837, ''Homage in Hermannstadt'', Transylvania (Sibiu, Romania) , Montenuovo 2569, Hauser-29, Old cabinet toning, NGC MS62",
+      "description": "Pegasus Auctions AB | ['Auction 14']",
+      "hammer_price_usd": 111.65,
+      "currency_original": "USD",
+      "price_original": 111.65,
+      "buyers_premium_included": false,
+      "sale_date": "2026-11-29",
       "image_url": null,
       "ngc": {
         "verified": false,
@@ -9125,7 +9290,7 @@
       "currency_original": "USD",
       "price_original": 285.0,
       "buyers_premium_included": false,
-      "sale_date": "2026-11-29",
+      "sale_date": "2026-11-30",
       "image_url": "https://images.hjbltd.com/ancient-coins/cc118389a.jpg",
       "ngc": {
         "verified": false,

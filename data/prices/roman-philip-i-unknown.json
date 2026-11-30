@@ -21,9 +21,9 @@
   "grade_distribution": {
     "F": 10,
     "G": 6,
-    "AU": 381,
     "VF": 41,
     "MS": 332,
+    "AU": 381,
     "XF": 105
   },
   "thumbnail_url": "https://media.coinarchives.com/00d7e3fba501bc224cba6008227efd56/img/heritage/61667/image23156.jpg",
@@ -152,39 +152,6 @@
         "verified": false,
         "cert_number": null,
         "grade": "G",
-        "grade_numeric": null,
-        "strike_score": null,
-        "surface_score": null,
-        "details_grade": null,
-        "fine_style": false,
-        "certification_url": null,
-        "grading_service": "ngc"
-      },
-      "metadata": {
-        "mint": null,
-        "weight_g": null,
-        "diameter_mm": null,
-        "obverse_desc": null,
-        "reverse_desc": null
-      }
-    },
-    {
-      "id": "sixbid-a026a077595b",
-      "source": "sixbid",
-      "listing_type": "auction_realized",
-      "lot_url": "https://www.sixbid.com/en/coinstore/13840/roman-empire/12273019/roman-empire-philippus-ii-antoninianus",
-      "title": "Roman Empire, Philippus II, Antoninianus 244-246 year, Silver 4.5 g., RIC IV.3#219, Numista# 282405. Obv: Bust of Philip II, radiate, draped, cuirassed, right. M IVL PHILIPPVS CAES. Rev: Philip II, standing left, holding globe in right hand and standard in left hand; at feet, captive. PRINCIPI IVVENT <br> NGC Ch AU",
-      "description": "Coinstore | ['Auction 15']",
-      "hammer_price_usd": 270.6,
-      "currency_original": "USD",
-      "price_original": 270.595,
-      "buyers_premium_included": false,
-      "sale_date": "2026-05-30",
-      "image_url": null,
-      "ngc": {
-        "verified": false,
-        "cert_number": null,
-        "grade": "AU",
         "grade_numeric": null,
         "strike_score": null,
         "surface_score": null,
@@ -360,6 +327,39 @@
       },
       "metadata": {
         "mint": "",
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "sixbid-a026a077595b",
+      "source": "sixbid",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.sixbid.com/en/coinstore/13840/roman-empire/12273019/roman-empire-philippus-ii-antoninianus",
+      "title": "Roman Empire, Philippus II, Antoninianus 244-246 year, Silver 4.5 g., RIC IV.3#219, Numista# 282405. Obv: Bust of Philip II, radiate, draped, cuirassed, right. M IVL PHILIPPVS CAES. Rev: Philip II, standing left, holding globe in right hand and standard in left hand; at feet, captive. PRINCIPI IVVENT <br> NGC Ch AU",
+      "description": "Coinstore | ['Auction 15']",
+      "hammer_price_usd": 270.6,
+      "currency_original": "USD",
+      "price_original": 270.595,
+      "buyers_premium_included": false,
+      "sale_date": "2026-05-30",
+      "image_url": null,
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "AU",
+        "grade_numeric": null,
+        "strike_score": null,
+        "surface_score": null,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": null,
         "weight_g": null,
         "diameter_mm": null,
         "obverse_desc": null,
