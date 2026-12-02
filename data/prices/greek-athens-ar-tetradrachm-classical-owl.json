@@ -8,8 +8,8 @@
   "ruler_rarity": null,
   "denomination": "AR Tetradrachm",
   "metal": "silver",
-  "sale_count": 715,
-  "realized_count": 694,
+  "sale_count": 716,
+  "realized_count": 695,
   "fixed_price_count": 0,
   "ngc_verified_count": 0,
   "price_range_usd": {
@@ -17,13 +17,13 @@
     "max": 36000.0
   },
   "median_price_usd": 1920.0,
-  "last_sale_date": "2026-11-05",
+  "last_sale_date": "2026-12-01",
   "grade_distribution": {
     "XF": 29,
     "MS": 525,
+    "G": 2,
     "AU": 151,
     "VF": 7,
-    "G": 1,
     "F": 2
   },
   "thumbnail_url": "https://media.coinarchives.com/56d3f4b992aa4fd9fe5e7d35ea4b2d38/img/heritage/3136/image31028.jpg",
@@ -191,6 +191,39 @@
         "details_grade": null,
         "fine_style": false,
         "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": null,
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "sixbid-e6e46f2b7a21",
+      "source": "sixbid",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.sixbid.com/en/tcc-group-companies/14277/ancient-greece/12682499/attica-athens-ar-tetradrachm",
+      "title": "Attica, Athens, AR Tetradrachm <br> Graded AU Strike: 4/5, Surface: 4/5 | ANCIENT GREECE. ATTICA, ATHENS. <br>Silver Tetradrachm, circa 454-404 BC. <br>Obv: head of Athena right, wearing crested Attic helmet ornamented with three olive leaves above visor and spiral palmette on bowl, round earring with central boss, and pearl necklace. Rev: owl standing right with head facing, olive sprig and crescent behind, \u0391\u0398\u0395 before; all within incuse square.<br><br><i>In secure plastic holder, graded NGC Graded AU Strike: 4/5, Surface: 4/5, certification number <a href=\"https://www.ngccoin.com/certlookup/8559258-004/Other/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">8559258-004</a>.</i><br><br>Reference: Kroll-8; Dewing-1591; SNG Copenhagen-31; HGC 4-1597.<br>Weight: 17.21g.<br>Diameter: 23mm.<br>Die Axis: 11h.<br><br>PLEASE NOTE: <br><br>A 22.50% buyer's premium will be charged separately. VAT on the buyer's premium may apply in accordance with UK regulations. Payment can be made in EUR, CHF, or USD for an exchange fee. Please contact us to find out more.",
+      "description": "The Coin Cabinet | ['Kallista VI']",
+      "hammer_price_usd": 1583.8,
+      "currency_original": "USD",
+      "price_original": 1583.7987,
+      "buyers_premium_included": false,
+      "sale_date": "2026-12-01",
+      "image_url": null,
+      "ngc": {
+        "verified": false,
+        "cert_number": "8559258-004",
+        "grade": "G",
+        "grade_numeric": null,
+        "strike_score": 4,
+        "surface_score": 4,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": "https://www.ngccoin.com/certlookup/8559258004/",
         "grading_service": "ngc"
       },
       "metadata": {
