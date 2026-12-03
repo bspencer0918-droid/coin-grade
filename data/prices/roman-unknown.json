@@ -5022,39 +5022,6 @@
       }
     },
     {
-      "id": "sixbid-34e0bd9e804c",
-      "source": "sixbid",
-      "listing_type": "auction_realized",
-      "lot_url": "https://www.sixbid.com/en/pegasus-auctions/14244/germany/12641286/germany-regensburg-ferdinand-iii-silver",
-      "title": "Germany, Regensburg, Ferdinand III, Silver strike of a 2 Ducats 1636,  Montenuovo 801, ''Commemorating the coronation in Regensburg of Ferdinand III as Holy Roman Emperor'', Old cabinet toning, NGC AU58, Top Pop and single finest graded! Very Rare condition!",
-      "description": "Pegasus Auctions AB | ['Auction 14']",
-      "hammer_price_usd": 766.99,
-      "currency_original": "USD",
-      "price_original": 766.99,
-      "buyers_premium_included": false,
-      "sale_date": "2026-11-29",
-      "image_url": null,
-      "ngc": {
-        "verified": false,
-        "cert_number": null,
-        "grade": "AU",
-        "grade_numeric": null,
-        "strike_score": null,
-        "surface_score": null,
-        "details_grade": null,
-        "fine_style": false,
-        "certification_url": null,
-        "grading_service": "ngc"
-      },
-      "metadata": {
-        "mint": null,
-        "weight_g": null,
-        "diameter_mm": null,
-        "obverse_desc": null,
-        "reverse_desc": null
-      }
-    },
-    {
       "id": "sixbid-89e1de7c31b6",
       "source": "sixbid",
       "listing_type": "auction_realized",
@@ -5072,6 +5039,39 @@
         "cert_number": null,
         "grade": "MS",
         "grade_numeric": 63,
+        "strike_score": null,
+        "surface_score": null,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": null,
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "sixbid-34e0bd9e804c",
+      "source": "sixbid",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.sixbid.com/en/pegasus-auctions/14244/germany/12641286/germany-regensburg-ferdinand-iii-silver",
+      "title": "Germany, Regensburg, Ferdinand III, Silver strike of a 2 Ducats 1636,  Montenuovo 801, ''Commemorating the coronation in Regensburg of Ferdinand III as Holy Roman Emperor'', Old cabinet toning, NGC AU58, Top Pop and single finest graded! Very Rare condition!",
+      "description": "Pegasus Auctions AB | ['Auction 14']",
+      "hammer_price_usd": 766.99,
+      "currency_original": "USD",
+      "price_original": 766.99,
+      "buyers_premium_included": false,
+      "sale_date": "2026-11-29",
+      "image_url": null,
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "AU",
+        "grade_numeric": null,
         "strike_score": null,
         "surface_score": null,
         "details_grade": null,
