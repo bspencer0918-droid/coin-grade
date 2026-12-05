@@ -235,39 +235,6 @@
       }
     },
     {
-      "id": "coinarchives-8c7d6423c71b",
-      "source": "coinarchives",
-      "listing_type": "auction_realized",
-      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2801699&AucID=7287&Lot=33086&Val=65e7d732ce1f1108d9b56f3d5363ff8a",
-      "title": "Heritage World Coin Auctions - ANA Signature Sale 3135, Lot 33086 \u2014 Ancients\nValentinian III, Western Roman Empire (AD 425-455). AV solidus (21mm, 4.35 gm, 7h). NGC Choice AU 5/5 - 4/5. Thessalonica, AD 437. D N PLA VALENTI-NIANVS P F AVG, pearl-diademed, helmeted, dr",
-      "description": "Ancients\nValentinian III, Western Roman Empire (AD 425-455). AV solidus (21mm, 4.35 gm, 7h). NGC Choice AU 5/5 - 4/5. Thessalonica, AD 437. D N PLA VALENTI-NIANVS P F AVG, pearl-diademed, helmeted, draped, and cuirassed bust of Valentinian III right / FELICITER-NVBTIIS, Theodosius II standing facing between Valentinian III (on left) standing facing and Licinia Eudoxia (standing facing), all nimbate; COMOB in exergue. RIC X-, cf. 267 for reverse type under Theodosius II. Depeyrot-. Rare and int...",
-      "hammer_price_usd": 44000.0,
-      "currency_original": "USD",
-      "price_original": 44000.0,
-      "buyers_premium_included": false,
-      "sale_date": "2026-09-01",
-      "image_url": "https://media.coinarchives.com/ada978c39ee46fdfb1bb42a80291ff72/img/heritage/3135/image33086.jpg",
-      "ngc": {
-        "verified": false,
-        "cert_number": null,
-        "grade": "AU",
-        "grade_numeric": 5,
-        "strike_score": 5,
-        "surface_score": 4,
-        "details_grade": null,
-        "fine_style": false,
-        "certification_url": null,
-        "grading_service": "ngc"
-      },
-      "metadata": {
-        "mint": "",
-        "weight_g": null,
-        "diameter_mm": null,
-        "obverse_desc": null,
-        "reverse_desc": null
-      }
-    },
-    {
       "id": "coinarchives-dec7dc3ca31a",
       "source": "coinarchives",
       "listing_type": "auction_realized",
@@ -287,6 +254,39 @@
         "grade_numeric": 5,
         "strike_score": 5,
         "surface_score": 3,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": "",
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "coinarchives-8c7d6423c71b",
+      "source": "coinarchives",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2801699&AucID=7287&Lot=33086&Val=65e7d732ce1f1108d9b56f3d5363ff8a",
+      "title": "Heritage World Coin Auctions - ANA Signature Sale 3135, Lot 33086 \u2014 Ancients\nValentinian III, Western Roman Empire (AD 425-455). AV solidus (21mm, 4.35 gm, 7h). NGC Choice AU 5/5 - 4/5. Thessalonica, AD 437. D N PLA VALENTI-NIANVS P F AVG, pearl-diademed, helmeted, dr",
+      "description": "Ancients\nValentinian III, Western Roman Empire (AD 425-455). AV solidus (21mm, 4.35 gm, 7h). NGC Choice AU 5/5 - 4/5. Thessalonica, AD 437. D N PLA VALENTI-NIANVS P F AVG, pearl-diademed, helmeted, draped, and cuirassed bust of Valentinian III right / FELICITER-NVBTIIS, Theodosius II standing facing between Valentinian III (on left) standing facing and Licinia Eudoxia (standing facing), all nimbate; COMOB in exergue. RIC X-, cf. 267 for reverse type under Theodosius II. Depeyrot-. Rare and int...",
+      "hammer_price_usd": 44000.0,
+      "currency_original": "USD",
+      "price_original": 44000.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-09-01",
+      "image_url": "https://media.coinarchives.com/ada978c39ee46fdfb1bb42a80291ff72/img/heritage/3135/image33086.jpg",
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "AU",
+        "grade_numeric": 5,
+        "strike_score": 5,
+        "surface_score": 4,
         "details_grade": null,
         "fine_style": false,
         "certification_url": null,
