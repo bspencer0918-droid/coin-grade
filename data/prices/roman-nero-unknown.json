@@ -8,24 +8,24 @@
   "ruler_rarity": null,
   "denomination": "Unknown",
   "metal": "bronze",
-  "sale_count": 170,
-  "realized_count": 169,
+  "sale_count": 171,
+  "realized_count": 170,
   "fixed_price_count": 1,
   "ngc_verified_count": 0,
   "price_range_usd": {
     "min": 1.0,
-    "max": 3720.0
+    "max": 4536.0
   },
   "median_price_usd": 264.0,
-  "last_sale_date": "2026-12-05",
+  "last_sale_date": "2026-12-06",
   "grade_distribution": {
     "VF": 85,
     "AU": 14,
-    "XF": 43,
+    "XF": 44,
     "F": 23,
     "VG": 5
   },
-  "thumbnail_url": "https://media.coinarchives.com/699016f4138f8cf35cfd93c16919a923/img/heritage/61667/image23221.jpg",
+  "thumbnail_url": "https://media.coinarchives.com/4e1a8c135f0e96b3b678f021fbf6f335/img/bolaffi/050/image00151.jpg",
   "median_weight_g": null,
   "top_strike_score": 4,
   "top_surface_score": 4,
@@ -277,7 +277,7 @@
       "currency_original": "USD",
       "price_original": 950.0,
       "buyers_premium_included": false,
-      "sale_date": "2026-12-05",
+      "sale_date": "2026-12-06",
       "image_url": "https://images.hjbltd.com/ancient-coins/cc110107a.jpg",
       "ngc": {
         "verified": false,
@@ -289,6 +289,39 @@
         "details_grade": null,
         "fine_style": false,
         "certification_url": "https://www.ngccoin.com/certlookup/1108119353/",
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": "",
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "coinarchives-a6a35aa9198b",
+      "source": "coinarchives",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2847999&AucID=7452&Lot=151&Val=9e0af827440587345fa85d6fb2842d3f",
+      "title": "Bolaffi Spa - Auction 50, Lot 151 \u2014 Monete Romane Imperiali\nNerone (54-68 d.C.)\nAureo databile agli anni 64-65 d.C. - Zecca: Roma - Diritto: testa laureata dell'Imperatore a destra - Rovescio: Giove seduto a sinistra tiene un fulmine co",
+      "description": "Monete Romane Imperiali\nNerone (54-68 d.C.)\nAureo databile agli anni 64-65 d.C. - Zecca: Roma - Diritto: testa laureata dell'Imperatore a destra - Rovescio: Giove seduto a sinistra tiene un fulmine con la mano destra e un lungo scettro verticale con la sinistra - gr. 7,34 - q.SPL - Proveniente dall'asta Heritage Signature Sale 3037, New York 4.1.2015, n. 30136 (ex NGC XF 5/5 - 2/5, marks) (Coh. n. 118) (R.I.C. I(2)/153/52) (Calic\u00f2 n. 412)\n\nStarting price: 4000 EUR...",
+      "hammer_price_usd": 4536.0,
+      "currency_original": "EUR",
+      "price_original": 4200.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-12-03",
+      "image_url": "https://media.coinarchives.com/4e1a8c135f0e96b3b678f021fbf6f335/img/bolaffi/050/image00151.jpg",
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "XF",
+        "grade_numeric": 5,
+        "strike_score": 5,
+        "surface_score": 2,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
         "grading_service": "ngc"
       },
       "metadata": {
