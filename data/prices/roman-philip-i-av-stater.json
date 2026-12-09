@@ -8,8 +8,8 @@
   "ruler_rarity": null,
   "denomination": "AV Stater",
   "metal": "gold",
-  "sale_count": 263,
-  "realized_count": 263,
+  "sale_count": 264,
+  "realized_count": 264,
   "fixed_price_count": 0,
   "ngc_verified_count": 0,
   "price_range_usd": {
@@ -17,15 +17,15 @@
     "max": 130000.0
   },
   "median_price_usd": 6250.0,
-  "last_sale_date": "2026-11-23",
+  "last_sale_date": "2026-12-05",
   "grade_distribution": {
-    "XF": 60,
+    "XF": 61,
     "MS": 78,
     "AU": 98,
     "F": 4,
     "VF": 23
   },
-  "thumbnail_url": "https://media.coinarchives.com/371cd37e72b80bc1f597ed0cad880ee3/img/heritage/61657/image24003.jpg",
+  "thumbnail_url": "https://media.coinarchives.com/c7a75d620033056a5ce2a1b8ae79457b/img/heritage/3137/image36001.jpg",
   "median_weight_g": null,
   "top_strike_score": 5,
   "top_surface_score": 4,
@@ -161,6 +161,39 @@
       },
       "metadata": {
         "mint": null,
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "coinarchives-d9ab867fe561",
+      "source": "coinarchives",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2849244&AucID=7455&Lot=36001&Val=c439ea6c6322082fb4fbf0427733d0f7",
+      "title": "Heritage World Coin Auctions - Hong Kong Signature Sale 3137, Lot 36001 \u2014 Ancients\nMACEDONIAN KINGDOM. Philip II (359-336 BC). AV stater (18mm, 8.61 gm, 1h). NGC Choice XF 5/5 - 4/5, Fine Style. Posthumous issue, Magnesia ad Maeandrum, ca. 323-316 BC. Laureate head of Apoll",
+      "description": "Ancients\nMACEDONIAN KINGDOM. Philip II (359-336 BC). AV stater (18mm, 8.61 gm, 1h). NGC Choice XF 5/5 - 4/5, Fine Style. Posthumous issue, Magnesia ad Maeandrum, ca. 323-316 BC. Laureate head of Apollo right / \u03a6\u0399\u039b\u0399\u03a0\u03a0\u039f\u03a5, charioteer driving fast biga galloping right, kentron in outstretched right hand, reins in left; bee (seen from above) below horse, spearhead right in exergue. Le Rider pl. 90, 15 var. (no spearhead). SNG ANS 310-314.  www.HA.com/TexasAuctioneerLicenseNotice\n\nhttps://coins.ha.c...",
+      "hammer_price_usd": 7100.0,
+      "currency_original": "USD",
+      "price_original": 7100.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-12-05",
+      "image_url": "https://media.coinarchives.com/c7a75d620033056a5ce2a1b8ae79457b/img/heritage/3137/image36001.jpg",
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "XF",
+        "grade_numeric": 5,
+        "strike_score": 5,
+        "surface_score": 4,
+        "details_grade": null,
+        "fine_style": true,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": "",
         "weight_g": null,
         "diameter_mm": null,
         "obverse_desc": null,

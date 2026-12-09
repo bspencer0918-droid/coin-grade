@@ -8,8 +8,8 @@
   "ruler_rarity": null,
   "denomination": "AR Didrachm",
   "metal": "silver",
-  "sale_count": 143,
-  "realized_count": 142,
+  "sale_count": 144,
+  "realized_count": 143,
   "fixed_price_count": 0,
   "ngc_verified_count": 0,
   "price_range_usd": {
@@ -17,16 +17,16 @@
     "max": 42000.0
   },
   "median_price_usd": 1560.0,
-  "last_sale_date": "2026-11-05",
+  "last_sale_date": "2026-12-08",
   "grade_distribution": {
     "XF": 51,
     "VF": 20,
     "AU": 41,
+    "F": 2,
     "MS": 26,
-    "G": 4,
-    "F": 1
+    "G": 4
   },
-  "thumbnail_url": "https://media.coinarchives.com/0df1a5aab7b26e03f8ded75be858faa8/img/ponterio/cco_sep26/image73013.jpg",
+  "thumbnail_url": "https://media.coinarchives.com/b6a943f43bb1eebb34cb2e8b36c0ecf4/img/heritage/61674/image24192.jpg",
   "median_weight_g": null,
   "top_strike_score": 5,
   "top_surface_score": 4,
@@ -360,6 +360,39 @@
       },
       "metadata": {
         "mint": null,
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "coinarchives-b5dc499718bc",
+      "source": "coinarchives",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2849478&AucID=7454&Lot=24192&Val=4ad265277591d83566f9bfb36fe50be2",
+      "title": "Heritage World Coin Auctions - Showcase Auction 61674, Lot 24192 \u2014 Ancients\nPHOENICIA. Tyre. 'Ozmilk (Azemilkos). Ca. 349-311/310 BC. AR shekel or didrachm (22mm, 8.40 gm, 11h). NGC Fine 3/5 - 3/5, edge chips. Dated Regnal Year 4 (346/345 BC). Bearded deity (Melqart?",
+      "description": "Ancients\nPHOENICIA. Tyre. 'Ozmilk (Azemilkos). Ca. 349-311/310 BC. AR shekel or didrachm (22mm, 8.40 gm, 11h). NGC Fine 3/5 - 3/5, edge chips. Dated Regnal Year 4 (346/345 BC). Bearded deity (Melqart?), bow in left hand, reins in right, riding winged hippocamp right above waves; dolphin right below, all within guilloche beaded border / Owl standing right, head facing, flail and crook over left shoulder; O / IIII (date and king's name) in right field, all within guilloche beaded border in incus...",
+      "hammer_price_usd": 170.0,
+      "currency_original": "USD",
+      "price_original": 170.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-12-08",
+      "image_url": "https://media.coinarchives.com/b6a943f43bb1eebb34cb2e8b36c0ecf4/img/heritage/61674/image24192.jpg",
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "F",
+        "grade_numeric": null,
+        "strike_score": 3,
+        "surface_score": 3,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": "",
         "weight_g": null,
         "diameter_mm": null,
         "obverse_desc": null,

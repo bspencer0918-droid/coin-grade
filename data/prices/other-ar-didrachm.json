@@ -8,8 +8,8 @@
   "ruler_rarity": null,
   "denomination": "AR Didrachm",
   "metal": "silver",
-  "sale_count": 71,
-  "realized_count": 70,
+  "sale_count": 72,
+  "realized_count": 71,
   "fixed_price_count": 1,
   "ngc_verified_count": 0,
   "price_range_usd": {
@@ -17,15 +17,16 @@
     "max": 50400.0
   },
   "median_price_usd": 1680.0,
-  "last_sale_date": "2026-12-08",
+  "last_sale_date": "2026-12-09",
   "grade_distribution": {
     "VF": 11,
     "G": 2,
+    "F": 1,
     "AU": 38,
     "XF": 14,
     "MS": 6
   },
-  "thumbnail_url": "https://media.coinarchives.com/6c1593022626ab2de2b894228ae2edff/img/heritage/61628/image25001.jpg",
+  "thumbnail_url": "https://media.coinarchives.com/c49aebc5d07f7deeb850553edc7b8bcf/img/heritage/61674/image24154.jpg",
   "median_weight_g": null,
   "top_strike_score": 4,
   "top_surface_score": 2,
@@ -79,7 +80,7 @@
       "currency_original": "USD",
       "price_original": 975.0,
       "buyers_premium_included": false,
-      "sale_date": "2026-12-08",
+      "sale_date": "2026-12-09",
       "image_url": "https://images.hjbltd.com/ancient-coins/cc102921a.jpg",
       "ngc": {
         "verified": false,
@@ -91,6 +92,39 @@
         "details_grade": null,
         "fine_style": false,
         "certification_url": "https://www.ngccoin.com/certlookup/843240819/",
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": "",
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "coinarchives-717eafeb313e",
+      "source": "coinarchives",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2849440&AucID=7454&Lot=24154&Val=45ac1342a111f702585a8534e6205acc",
+      "title": "Heritage World Coin Auctions - Showcase Auction 61674, Lot 24154 \u2014 Ancients\nSELEUCID KINGDOM. Demetrius II Nicator, Second Reign (129-125 BC). AR didrachm (20mm, 6.62 gm, 1h). NGC Choice Fine 3/5 - 3/5, flan flaws, brushed. Tyre, dated Seleucid Era 184 (129/128 BC). ",
+      "description": "Ancients\nSELEUCID KINGDOM. Demetrius II Nicator, Second Reign (129-125 BC). AR didrachm (20mm, 6.62 gm, 1h). NGC Choice Fine 3/5 - 3/5, flan flaws, brushed. Tyre, dated Seleucid Era 184 (129/128 BC). Diademed and draped bust of Demetrius II right / Eagle standing left on prow right, palm frond in background, A/PE above monogram of Tyre above club in left field, A\u03a3\u03a5 monogram above \u0394HP (date) in right field, \u0393HP monogram between legs. SC 2196.2c.  www.HA.com/TexasAuctioneerLicenseNotice\n\nhttps:/...",
+      "hammer_price_usd": 160.0,
+      "currency_original": "USD",
+      "price_original": 160.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-12-08",
+      "image_url": "https://media.coinarchives.com/c49aebc5d07f7deeb850553edc7b8bcf/img/heritage/61674/image24154.jpg",
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "F",
+        "grade_numeric": null,
+        "strike_score": 3,
+        "surface_score": 3,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
         "grading_service": "ngc"
       },
       "metadata": {

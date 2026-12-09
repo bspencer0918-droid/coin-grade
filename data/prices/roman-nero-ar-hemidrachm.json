@@ -8,20 +8,20 @@
   "ruler_rarity": null,
   "denomination": "AR Hemidrachm",
   "metal": "silver",
-  "sale_count": 8,
-  "realized_count": 8,
+  "sale_count": 10,
+  "realized_count": 10,
   "fixed_price_count": 0,
   "ngc_verified_count": 0,
   "price_range_usd": {
-    "min": 220.0,
+    "min": 1.0,
     "max": 840.0
   },
-  "median_price_usd": 390.0,
-  "last_sale_date": "2026-07-28",
+  "median_price_usd": 380.0,
+  "last_sale_date": "2026-12-08",
   "grade_distribution": {
     "XF": 4,
-    "MS": 2,
-    "VF": 2
+    "VF": 4,
+    "MS": 2
   },
   "thumbnail_url": "https://media.coinarchives.com/f288d2ac35c54e3f639ee248fa5fbcb9/img/heritage/61635/image23313.jpg",
   "median_weight_g": null,
@@ -54,6 +54,39 @@
         "strike_score": 4,
         "surface_score": 2,
         "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": null,
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "sixbid-3a4e02b3c0f2",
+      "source": "sixbid",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.sixbid.com/en/heritage-auctions-inc/14266/ancients-roman-provincial/12674068/cappadocia-caesarea-nero-as-augustus",
+      "title": "CAPPADOCIA. Caesarea. Nero, as Augustus (AD 54-68). AR hemidrachm (14mm, 1h). NGC Choice VF, scratches. NERO CLAVD DIVI CLAVD F CAESAR AVG GERMANI, laureate head of Nero right / Nike standing right with foot on globe, seen from three-quarter behind view, draped below waist, inscribing shield set on right knee. RPC I 3646.  Nero, born Lucius Domitius Ahenobarbus in 37 AD, ascended to the Roman imperial throne in 54 AD, initiating a tumultuous reign that both captivated and horrified contemporaries. Initially perceived as a youthful and promising ruler, Nero's early years were marked by relative stability. However, his later years were characterized by a series of erratic and tyrannical acts. Nero's infatuation with the arts and his lavish spending on grandiose construction projects, such as the Domus Aurea, strained the Roman treasury. His ruthless suppression of the Pisonian conspiracy and persecution of Christians tarnished his legacy further. The Great Fire of Rome in 64 AD, though often attributed to Nero, remains a subject of historical debate. Ultimately, Nero's reign culminated in a revolt by the Roman Senate, leading to his suicide in 68 AD, marking the end of the Julio-Claudian dynasty and leaving a complex legacy as both a patron of the arts and a symbol of tyranny in Roman history.   HID05401242017  \u00a9 2026 Heritage Auctions | All Rights Reserved www.HA.com/TexasAuctioneerLicenseNotice",
+      "description": "Heritage Auctions, Inc. | ['Auction #61674']",
+      "hammer_price_usd": 1.0,
+      "currency_original": "USD",
+      "price_original": 1.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-12-08",
+      "image_url": null,
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "VF",
+        "grade_numeric": null,
+        "strike_score": null,
+        "surface_score": null,
+        "details_grade": "Scratche",
         "fine_style": false,
         "certification_url": null,
         "grading_service": "ngc"
@@ -120,6 +153,39 @@
         "strike_score": 4,
         "surface_score": 2,
         "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": "",
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "coinarchives-ebcbe0930b7c",
+      "source": "coinarchives",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2849589&AucID=7454&Lot=24303&Val=541ef619bfec18d9d17da4cbed4a5d8d",
+      "title": "Heritage World Coin Auctions - Showcase Auction 61674, Lot 24303 \u2014 Ancients\nCAPPADOCIA. Caesarea. Nero, as Augustus (AD 54-68). AR hemidrachm (14mm, 1h). NGC Choice VF, scratches. NERO CLAVD DIVI CLAVD F CAESAR AVG GERMANI, laureate head of Nero right / Nike standing",
+      "description": "Ancients\nCAPPADOCIA. Caesarea. Nero, as Augustus (AD 54-68). AR hemidrachm (14mm, 1h). NGC Choice VF, scratches. NERO CLAVD DIVI CLAVD F CAESAR AVG GERMANI, laureate head of Nero right / Nike standing right with foot on globe, seen from three-quarter behind view, draped below waist, inscribing shield set on right knee. RPC I 3646.\n\nNero, born Lucius Domitius Ahenobarbus in 37 AD, ascended to the Roman imperial throne in 54 AD, initiating a tumultuous reign that both captivated and horrified co...",
+      "hammer_price_usd": 380.0,
+      "currency_original": "USD",
+      "price_original": 380.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-12-08",
+      "image_url": "https://media.coinarchives.com/2bd8e71977c716f0f443e5e8c061107b/img/heritage/61674/image24303.jpg",
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "VF",
+        "grade_numeric": null,
+        "strike_score": null,
+        "surface_score": null,
+        "details_grade": "Scratche",
         "fine_style": false,
         "certification_url": null,
         "grading_service": "ngc"

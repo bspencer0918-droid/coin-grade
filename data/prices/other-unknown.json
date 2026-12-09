@@ -8,28 +8,28 @@
   "ruler_rarity": null,
   "denomination": "Unknown",
   "metal": "unknown",
-  "sale_count": 1778,
-  "realized_count": 1737,
+  "sale_count": 1780,
+  "realized_count": 1739,
   "fixed_price_count": 1,
   "ngc_verified_count": 0,
   "price_range_usd": {
-    "min": 30.0,
+    "min": 1.0,
     "max": 312000.0
   },
   "median_price_usd": 616.45,
-  "last_sale_date": "2026-12-08",
+  "last_sale_date": "2026-12-09",
   "grade_distribution": {
     "XF": 251,
     "MS": 588,
     "P": 42,
-    "VF": 369,
+    "VF": 371,
     "AU": 360,
     "F": 110,
     "AG": 2,
     "G": 45,
     "VG": 11
   },
-  "thumbnail_url": "https://media.coinarchives.com/93d22a8fb63e0f01110048bf5008a893/img/heritage/61667/image23177.jpg",
+  "thumbnail_url": "https://media.coinarchives.com/a805f1c80070f030f1e454ca0ea96139/img/heritage/61674/image24074.jpg",
   "median_weight_g": null,
   "top_strike_score": 5,
   "top_surface_score": 3,
@@ -7465,6 +7465,39 @@
       }
     },
     {
+      "id": "sixbid-cb123d8edf91",
+      "source": "sixbid",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.sixbid.com/en/heritage-auctions-inc/14266/ancients-greek/12673839/ionia-phocaea-ca-387-326-bc",
+      "title": "IONIA. Phocaea. Ca. 387-326 BC. EL hecte (10mm, 2.55 gm). NGC VF 5/5 - 4/5. Horned head of young Pan left, wearing ivy wreath / Quadripartite incuse square, partially filled. Bodenstedt 97.  Situated on the western coast of modern-day Turkey, Phocaea was an ancient Ionian city celebrated for its maritime prowess and commercial acumen. This mercantile dynamism was reflected in the city's distinct contribution to the history of coinage. Phocaea was among the earliest cities to produce electrum coinage, a naturally occurring alloy of gold and silver that was a precursor to the later, more standardized coinage in pure gold and silver. This Phocaean electrum coinage, minted around the sixth through fourth centuries BC, was characterized by a range of richly symbolic designs, including mystical creatures, prominent deities, and civic emblems, all indicative of their vibrant cultural life and marked by exceptional detail and high relief owing to the skill of Ionian die engravers.   HID05401242017  \u00a9 2026 Heritage Auctions | All Rights Reserved www.HA.com/TexasAuctioneerLicenseNotice",
+      "description": "Heritage Auctions, Inc. | ['Auction #61674']",
+      "hammer_price_usd": 1.0,
+      "currency_original": "USD",
+      "price_original": 1.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-12-08",
+      "image_url": null,
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "VF",
+        "grade_numeric": 5,
+        "strike_score": 5,
+        "surface_score": 4,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": null,
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
       "id": "sixbid-8a8ff9b739f1",
       "source": "sixbid",
       "listing_type": "auction_realized",
@@ -9247,39 +9280,6 @@
       }
     },
     {
-      "id": "sixbid-8e3882c9de11",
-      "source": "sixbid",
-      "listing_type": "auction_realized",
-      "lot_url": "https://www.sixbid.com/en/stacks-bowers-and-ponterio/13847/worldcoin-denmark/12277710/denmark-penny-nd-1047-75-lund",
-      "title": "DENMARK. Penny, ND (1047-75). Lund Mint. Svend II Estridsen. NGC AU Details--Peck Marked. <br> Hauberg-cf. 25 and cf. 9; Hauberg Collection-; Ramus & Devegge-cf. 175; Bruun-1797. Weight: 1.00 gms. This is an extremely rare issue, with Christ's right hand outstretched in blessing, subsidiary to Hbg-6, rather than together with the left hand in prayer. Has an old cabinet toning and blundered legends; large center crack.<p><em>The obverse is of Byzantine style, although this exact motif is not known on any Byzantine coin. It depicts Christ the Savior, nimbate, standing in front of the throne of David (in accordance with Luke 1:32-33), but here He is shown in prayer, interceding for His believers (Hebrews 7:25).</em></p><p><em></em><em>Defining for Hbg-25 is the throne and the hand in front in prayer, but the overall figure and style of the nimbate make it like one of the many variations for Hbg-9 (R&D-cf. 175).</em> <br> From the L.E. Bruun Collection.</p><p>Ex: Alfred Benzon Collection (Copenhagen - 1887) Lot # 348.</p>",
-      "description": "Stack\u2019s Bowers and Ponterio | ['The June 2026 World Premier Collectors Choice Auction']",
-      "hammer_price_usd": 800.0,
-      "currency_original": "USD",
-      "price_original": 800.0,
-      "buyers_premium_included": false,
-      "sale_date": "2026-06-09",
-      "image_url": null,
-      "ngc": {
-        "verified": false,
-        "cert_number": null,
-        "grade": "AU",
-        "grade_numeric": null,
-        "strike_score": null,
-        "surface_score": null,
-        "details_grade": null,
-        "fine_style": false,
-        "certification_url": null,
-        "grading_service": "ngc"
-      },
-      "metadata": {
-        "mint": null,
-        "weight_g": null,
-        "diameter_mm": null,
-        "obverse_desc": null,
-        "reverse_desc": null
-      }
-    },
-    {
       "id": "hjb-b49e34a563a4",
       "source": "hjb",
       "listing_type": "fixed_price",
@@ -9290,7 +9290,7 @@
       "currency_original": "USD",
       "price_original": 285.0,
       "buyers_premium_included": false,
-      "sale_date": "2026-12-08",
+      "sale_date": "2026-12-09",
       "image_url": "https://images.hjbltd.com/ancient-coins/cc118389a.jpg",
       "ngc": {
         "verified": false,
@@ -9306,6 +9306,39 @@
       },
       "metadata": {
         "mint": "PHIME LS A. OR CNN",
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "coinarchives-19b17cf770c8",
+      "source": "coinarchives",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2849360&AucID=7454&Lot=24074&Val=193ca6a5df0bcccbc616beb2dcc40454",
+      "title": "Heritage World Coin Auctions - Showcase Auction 61674, Lot 24074 \u2014 Ancients\nIONIA. Phocaea. Ca. 387-326 BC. EL hecte (10mm, 2.55 gm). NGC VF 5/5 - 4/5. Horned head of young Pan left, wearing ivy wreath / Quadripartite incuse square, partially filled. Bodenstedt 97.\n\n",
+      "description": "Ancients\nIONIA. Phocaea. Ca. 387-326 BC. EL hecte (10mm, 2.55 gm). NGC VF 5/5 - 4/5. Horned head of young Pan left, wearing ivy wreath / Quadripartite incuse square, partially filled. Bodenstedt 97.\n\nSituated on the western coast of modern-day Turkey, Phocaea was an ancient Ionian city celebrated for its maritime prowess and commercial acumen. This mercantile dynamism was reflected in the city's distinct contribution to the history of coinage. Phocaea was among the earliest cities to produce e...",
+      "hammer_price_usd": 850.0,
+      "currency_original": "USD",
+      "price_original": 850.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-12-08",
+      "image_url": "https://media.coinarchives.com/a805f1c80070f030f1e454ca0ea96139/img/heritage/61674/image24074.jpg",
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "VF",
+        "grade_numeric": 5,
+        "strike_score": 5,
+        "surface_score": 4,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": "",
         "weight_g": null,
         "diameter_mm": null,
         "obverse_desc": null,
@@ -11055,6 +11088,39 @@
       },
       "metadata": {
         "mint": "",
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "sixbid-8e3882c9de11",
+      "source": "sixbid",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.sixbid.com/en/stacks-bowers-and-ponterio/13847/worldcoin-denmark/12277710/denmark-penny-nd-1047-75-lund",
+      "title": "DENMARK. Penny, ND (1047-75). Lund Mint. Svend II Estridsen. NGC AU Details--Peck Marked. <br> Hauberg-cf. 25 and cf. 9; Hauberg Collection-; Ramus & Devegge-cf. 175; Bruun-1797. Weight: 1.00 gms. This is an extremely rare issue, with Christ's right hand outstretched in blessing, subsidiary to Hbg-6, rather than together with the left hand in prayer. Has an old cabinet toning and blundered legends; large center crack.<p><em>The obverse is of Byzantine style, although this exact motif is not known on any Byzantine coin. It depicts Christ the Savior, nimbate, standing in front of the throne of David (in accordance with Luke 1:32-33), but here He is shown in prayer, interceding for His believers (Hebrews 7:25).</em></p><p><em></em><em>Defining for Hbg-25 is the throne and the hand in front in prayer, but the overall figure and style of the nimbate make it like one of the many variations for Hbg-9 (R&D-cf. 175).</em> <br> From the L.E. Bruun Collection.</p><p>Ex: Alfred Benzon Collection (Copenhagen - 1887) Lot # 348.</p>",
+      "description": "Stack\u2019s Bowers and Ponterio | ['The June 2026 World Premier Collectors Choice Auction']",
+      "hammer_price_usd": 800.0,
+      "currency_original": "USD",
+      "price_original": 800.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-06-09",
+      "image_url": null,
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "AU",
+        "grade_numeric": null,
+        "strike_score": null,
+        "surface_score": null,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": null,
         "weight_g": null,
         "diameter_mm": null,
         "obverse_desc": null,

@@ -8,20 +8,20 @@
   "ruler_rarity": null,
   "denomination": "AV Aureus",
   "metal": "gold",
-  "sale_count": 198,
-  "realized_count": 198,
+  "sale_count": 199,
+  "realized_count": 199,
   "fixed_price_count": 0,
   "ngc_verified_count": 0,
   "price_range_usd": {
     "min": 1920.0,
     "max": 26400.0
   },
-  "median_price_usd": 5521.25,
-  "last_sale_date": "2026-11-15",
+  "median_price_usd": 5522.5,
+  "last_sale_date": "2026-12-05",
   "grade_distribution": {
     "VF": 35,
     "AU": 66,
-    "XF": 56,
+    "XF": 57,
     "MS": 38,
     "F": 3
   },
@@ -156,6 +156,39 @@
         "surface_score": 3,
         "details_grade": null,
         "fine_style": true,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": "",
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "coinarchives-f2d349e29766",
+      "source": "coinarchives",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2849277&AucID=7455&Lot=36034&Val=8bf3cccab817ec4f75f6be762ac7af33",
+      "title": "Heritage World Coin Auctions - Hong Kong Signature Sale 3137, Lot 36034 \u2014 Ancients\nMarcus Aurelius, as Caesar (AD 161-180). AV aureus (18mm, 7.24 gm, 5h). NGC XF 5/5 - 4/5. Rome, AD 159-160. AVRELIVS-CAES AVG PII F, bare headed, draped, and cuirassed bust of Marcus Aurelius",
+      "description": "Ancients\nMarcus Aurelius, as Caesar (AD 161-180). AV aureus (18mm, 7.24 gm, 5h). NGC XF 5/5 - 4/5. Rome, AD 159-160. AVRELIVS-CAES AVG PII F, bare headed, draped, and cuirassed bust of Marcus Aurelius right, seen from behind / TR P-OT XIIII-C-O-S II, Mars advancing right, transverse spear in right hand, trophy over left shoulder. Calic\u00f3 1975. RIC III (Antoninus Pius) 481b.  www.HA.com/TexasAuctioneerLicenseNotice\n\nhttps://coins.ha.com/itm/ancients/roman-imperial/roman-imperial-marcus-aurelius-...",
+      "hammer_price_usd": 8000.0,
+      "currency_original": "USD",
+      "price_original": 8000.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-12-05",
+      "image_url": "https://media.coinarchives.com/f3dd0f36d372b51dd6dc4a5847a71480/img/heritage/3137/image36034.jpg",
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "XF",
+        "grade_numeric": 5,
+        "strike_score": 5,
+        "surface_score": 4,
+        "details_grade": null,
+        "fine_style": false,
         "certification_url": null,
         "grading_service": "ngc"
       },

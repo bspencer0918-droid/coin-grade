@@ -8,19 +8,19 @@
   "ruler_rarity": null,
   "denomination": "AR Hemidrachm",
   "metal": "silver",
-  "sale_count": 129,
-  "realized_count": 129,
+  "sale_count": 130,
+  "realized_count": 130,
   "fixed_price_count": 0,
   "ngc_verified_count": 0,
   "price_range_usd": {
     "min": 39.0,
     "max": 5760.0
   },
-  "median_price_usd": 89.0,
-  "last_sale_date": "2026-11-16",
+  "median_price_usd": 91.5,
+  "last_sale_date": "2026-12-08",
   "grade_distribution": {
     "VF": 26,
-    "F": 5,
+    "F": 6,
     "XF": 19,
     "AU": 42,
     "MS": 37
@@ -452,6 +452,39 @@
         "strike_score": 5,
         "surface_score": 3,
         "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": "",
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "coinarchives-5ca321e12297",
+      "source": "coinarchives",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2849563&AucID=7454&Lot=24277&Val=073580bcd48480a3d082f5f61b08d379",
+      "title": "Heritage World Coin Auctions - Showcase Auction 61674, Lot 24277 \u2014 Ancients\nSASANIAN KINGDOM. Ardashir I (AD 223/224-240). AR hemidrachm (19mm, 1.85 gm, 3h). NGC Choice Fine 5/5 - 3/5, scratches. Mint C (\"Ctesiphon\"), Phase 3, AD 233/234-238/239. Bust of Ardashir rig",
+      "description": "Ancients\nSASANIAN KINGDOM. Ardashir I (AD 223/224-240). AR hemidrachm (19mm, 1.85 gm, 3h). NGC Choice Fine 5/5 - 3/5, scratches. Mint C (\"Ctesiphon\"), Phase 3, AD 233/234-238/239. Bust of Ardashir right, wearing diadem and close-fitting headdress with korymbos and no ear flaps; pellet below diadem / Fire altar tied with diadems. Sunrise -. G\u00f6bl III/2. \n\nEx Pegasi Numismatics, private sale with old dealer's tag included.  www.HA.com/TexasAuctioneerLicenseNotice\n\nhttps://coins.ha.com/itm/ancient...",
+      "hammer_price_usd": 260.0,
+      "currency_original": "USD",
+      "price_original": 260.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-12-08",
+      "image_url": "https://media.coinarchives.com/b9cfce1971dc5dfb9ec0fbf1608414ef/img/heritage/61674/image24277.jpg",
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "F",
+        "grade_numeric": null,
+        "strike_score": 5,
+        "surface_score": 3,
+        "details_grade": "Scratche",
         "fine_style": false,
         "certification_url": null,
         "grading_service": "ngc"

@@ -8,30 +8,63 @@
   "ruler_rarity": null,
   "denomination": "AR Didrachm",
   "metal": "silver",
-  "sale_count": 8,
-  "realized_count": 8,
+  "sale_count": 9,
+  "realized_count": 9,
   "fixed_price_count": 0,
   "ngc_verified_count": 0,
   "price_range_usd": {
     "min": 124.0,
     "max": 463.0
   },
-  "median_price_usd": 233.5,
-  "last_sale_date": "2026-08-16",
+  "median_price_usd": 207.0,
+  "last_sale_date": "2026-12-08",
   "grade_distribution": {
-    "F": 5,
-    "VF": 3
+    "VF": 4,
+    "F": 5
   },
-  "thumbnail_url": "https://media.coinarchives.com/acf9470b543927a361ca0636f6ef07bd/img/heritage/61644/image21364.jpg",
+  "thumbnail_url": "https://media.coinarchives.com/f916827caff46058d88b7fc8a4003c00/img/heritage/61674/image24309.jpg",
   "median_weight_g": null,
   "top_strike_score": 5,
-  "top_surface_score": 4,
-  "top_grade_numeric": null,
+  "top_surface_score": 2,
+  "top_grade_numeric": 5,
   "dominant_service": "ngc",
   "series": null,
   "date_struck": null,
   "mint_mark": null,
   "sales": [
+    {
+      "id": "coinarchives-48f272d17a54",
+      "source": "coinarchives",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2849595&AucID=7454&Lot=24309&Val=e533976b03cac3f77aa1954168139c75",
+      "title": "Heritage World Coin Auctions - Showcase Auction 61674, Lot 24309 \u2014 Ancients\nSYRIA. Antioch. Trajan (AD 98-117). AR didrachm (20mm, 6.92 gm, 8h). NGC VF 5/5 - 2/5, marks, brushed, edge marks. AYTOKP KAIC N\u0404P TPAI-ANOC C\u0404B \u0393\u0404PM, laureate head of Trajan right / \u0394HMAPX \u0404",
+      "description": "Ancients\nSYRIA. Antioch. Trajan (AD 98-117). AR didrachm (20mm, 6.92 gm, 8h). NGC VF 5/5 - 2/5, marks, brushed, edge marks. AYTOKP KAIC N\u0404P TPAI-ANOC C\u0404B \u0393\u0404PM, laureate head of Trajan right / \u0394HMAPX \u0404\u039e Y\u03a0AT B, draped bust of Baalat-Hera left, seen from front, wearing kalathos, short scepter in right hand, roll in left. RPC III 3575.\n\nMarcus Ulpius Trajanus, better known as Trajan, carved his name in history as one of ancient Rome's most illustrious emperors, renowned for his military prowess a...",
+      "hammer_price_usd": 155.0,
+      "currency_original": "USD",
+      "price_original": 155.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-12-08",
+      "image_url": "https://media.coinarchives.com/f916827caff46058d88b7fc8a4003c00/img/heritage/61674/image24309.jpg",
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "VF",
+        "grade_numeric": 5,
+        "strike_score": 5,
+        "surface_score": 2,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": "",
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
     {
       "id": "coinarchives-b97d2a431658",
       "source": "coinarchives",

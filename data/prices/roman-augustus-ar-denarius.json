@@ -8,8 +8,8 @@
   "ruler_rarity": null,
   "denomination": "AR Denarius",
   "metal": "silver",
-  "sale_count": 1339,
-  "realized_count": 1339,
+  "sale_count": 1340,
+  "realized_count": 1340,
   "fixed_price_count": 0,
   "ngc_verified_count": 0,
   "price_range_usd": {
@@ -17,11 +17,11 @@
     "max": 33600.0
   },
   "median_price_usd": 504.0,
-  "last_sale_date": "2026-11-08",
+  "last_sale_date": "2026-12-05",
   "grade_distribution": {
     "F": 168,
     "VG": 41,
-    "XF": 398,
+    "XF": 399,
     "VF": 496,
     "AU": 193,
     "MS": 40,
@@ -388,6 +388,39 @@
         "strike_score": 4,
         "surface_score": 3,
         "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": "",
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "coinarchives-095a8542828a",
+      "source": "coinarchives",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2849275&AucID=7455&Lot=36032&Val=d47a383426a8dcacfddfd2908b850eb7",
+      "title": "Heritage World Coin Auctions - Hong Kong Signature Sale 3137, Lot 36032 \u2014 Ancients\nAugustus (27 BC-AD 14), with C. Antistius Reginus, as Moneyer. AR denarius (20mm, 3.78 gm, 1h). NGC XF 5/5 - 2/5, graffito. Rome, 13 BC. CAESAR-AVGVSTVS, bare head of Augustus right / C\u2022ANTIS",
+      "description": "Ancients\nAugustus (27 BC-AD 14), with C. Antistius Reginus, as Moneyer. AR denarius (20mm, 3.78 gm, 1h). NGC XF 5/5 - 2/5, graffito. Rome, 13 BC. CAESAR-AVGVSTVS, bare head of Augustus right / C\u2022ANTISTIVS\u2022REGINVS, simpulum and lituus above tripod and patera; III\u2022VIR in exergue. RIC I 410.\n\nEx Roma Numismatics, Auction XXX (21 March 2024), lot 415; Roma Numismatics, E-Sale 106 (16 February 2023), lot 767; Paul-Francis Jacquier, Auction 50 (16 September 2022), lot 243.  www.HA.com/TexasAuctionee...",
+      "hammer_price_usd": 1450.0,
+      "currency_original": "USD",
+      "price_original": 1450.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-12-05",
+      "image_url": "https://media.coinarchives.com/a839f865f146dc40d82790913c2d77e8/img/heritage/3137/image36032.jpg",
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "XF",
+        "grade_numeric": 5,
+        "strike_score": 5,
+        "surface_score": 2,
+        "details_grade": "Graffito",
         "fine_style": false,
         "certification_url": null,
         "grading_service": "ngc"

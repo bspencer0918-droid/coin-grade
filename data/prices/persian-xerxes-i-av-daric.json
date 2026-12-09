@@ -8,8 +8,8 @@
   "ruler_rarity": null,
   "denomination": "AV Daric",
   "metal": "gold",
-  "sale_count": 116,
-  "realized_count": 116,
+  "sale_count": 117,
+  "realized_count": 117,
   "fixed_price_count": 0,
   "ngc_verified_count": 0,
   "price_range_usd": {
@@ -17,14 +17,14 @@
     "max": 26400.0
   },
   "median_price_usd": 3600.0,
-  "last_sale_date": "2026-11-05",
+  "last_sale_date": "2026-12-08",
   "grade_distribution": {
+    "XF": 16,
     "AU": 49,
     "MS": 51,
-    "XF": 15,
     "VF": 1
   },
-  "thumbnail_url": "https://media.coinarchives.com/4a9243c812e8b5c79ed57e527fac1b00/img/heritage/3136/image31069.jpg",
+  "thumbnail_url": "https://media.coinarchives.com/6d4f14eb2c7cf5fa1572deb31e24e789/img/heritage/61674/image24099.jpg",
   "median_weight_g": null,
   "top_strike_score": 5,
   "top_surface_score": 4,
@@ -34,6 +34,39 @@
   "date_struck": null,
   "mint_mark": null,
   "sales": [
+    {
+      "id": "coinarchives-e77b0480e429",
+      "source": "coinarchives",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2849385&AucID=7454&Lot=24099&Val=cee38089af072867718663a016683f17",
+      "title": "Heritage World Coin Auctions - Showcase Auction 61674, Lot 24099 \u2014 Ancients\nACHAEMENID PERSIA. Xerxes II-Artaxerxes II (5th-4th centuries BC). AV daric (16mm, 8.31 gm). NGC Choice XF 3/5 - 4/5. Sardes, ca. 420-375 BC. Persian king or hero, wearing cidaris and candys,",
+      "description": "Ancients\nACHAEMENID PERSIA. Xerxes II-Artaxerxes II (5th-4th centuries BC). AV daric (16mm, 8.31 gm). NGC Choice XF 3/5 - 4/5. Sardes, ca. 420-375 BC. Persian king or hero, wearing cidaris and candys, in kneeling-running stance right, quiver over shoulder, body without indentations at waistline, dagger pointed at waist in right hand, bow outward in left / Irregular rectangular incuse punch with textured interior surfaces. Carradice Type IV, Group B (unlisted in gold, but examples now known fro...",
+      "hammer_price_usd": 1550.0,
+      "currency_original": "USD",
+      "price_original": 1550.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-12-08",
+      "image_url": "https://media.coinarchives.com/6d4f14eb2c7cf5fa1572deb31e24e789/img/heritage/61674/image24099.jpg",
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "XF",
+        "grade_numeric": 3,
+        "strike_score": 3,
+        "surface_score": 4,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": "",
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
     {
       "id": "coinarchives-4e1847b885ee",
       "source": "coinarchives",

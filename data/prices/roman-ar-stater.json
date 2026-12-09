@@ -8,17 +8,18 @@
   "ruler_rarity": null,
   "denomination": "AR Stater",
   "metal": "electrum",
-  "sale_count": 2,
-  "realized_count": 2,
+  "sale_count": 3,
+  "realized_count": 3,
   "fixed_price_count": 0,
   "ngc_verified_count": 0,
   "price_range_usd": {
-    "min": 280.0,
+    "min": 1.0,
     "max": 300.0
   },
-  "median_price_usd": 290.0,
-  "last_sale_date": "2026-06-27",
+  "median_price_usd": 280.0,
+  "last_sale_date": "2026-12-08",
   "grade_distribution": {
+    "F": 1,
     "VF": 1,
     "AU": 1
   },
@@ -32,6 +33,39 @@
   "date_struck": null,
   "mint_mark": null,
   "sales": [
+    {
+      "id": "sixbid-3a1334a609ce",
+      "source": "sixbid",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.sixbid.com/en/heritage-auctions-inc/14266/ancients-greek/12673837/ionia-phocaea-ca-477-388-bc",
+      "title": "IONIA. Phocaea. Ca. 477-388 BC. EL sixth-stater or hecte (9mm, 2.51 gm). NGC Fine 5/5 - 4/5. Head of nymph left, wearing pendant earring, hair confined by ampyx and ornate sphendone; small seal downward behind / Quadripartite incuse square. Bodenstedt 94. SNG von Aulock 2130.  Tracing their legacy to the vibrant universe of ancient Ionian Greece, the people of Phocaea, an eminent coastal city, have left indelible imprints on both history and folklore. Famed as accomplished sailors and traders, they navigated the Mediterranean and beyond, disseminating their culture, including their numismatic practices. Notably, Phocaean coinage often bore the enchanting imagery of nymphs, which formed an integral part of Greco-Roman mythology. These divine spirits, inhabiting natural elements such as streams, trees, and mountains, are often depicted as ethereal maidens. Their portrayal symbolized the deep symbiosis between elements like water and city life, an idea deeply embedded in the beliefs and lifestyle of the inhabitants of Phocaea. Whether seen frolicking through wooded landscapes on painted pottery or adorning coins as graceful figures, these nymphs personify the natural beauty idolized in ancient society and encapsulate an aesthetic appeal which, even in contemporary times, continues to captivate the observer.   HID05401242017  \u00a9 2026 Heritage Auctions | All Rights Reserved www.HA.com/TexasAuctioneerLicenseNotice",
+      "description": "Heritage Auctions, Inc. | ['Auction #61674']",
+      "hammer_price_usd": 1.0,
+      "currency_original": "USD",
+      "price_original": 1.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-12-08",
+      "image_url": null,
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "F",
+        "grade_numeric": null,
+        "strike_score": 5,
+        "surface_score": 4,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": null,
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
     {
       "id": "coinarchives-8170bea23a75",
       "source": "coinarchives",
