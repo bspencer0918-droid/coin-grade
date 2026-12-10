@@ -22,8 +22,8 @@
     "XF": 61,
     "MS": 78,
     "AU": 98,
-    "F": 4,
-    "VF": 23
+    "VF": 23,
+    "F": 4
   },
   "thumbnail_url": "https://media.coinarchives.com/c7a75d620033056a5ce2a1b8ae79457b/img/heritage/3137/image36001.jpg",
   "median_weight_g": null,
@@ -189,72 +189,6 @@
         "surface_score": 4,
         "details_grade": null,
         "fine_style": true,
-        "certification_url": null,
-        "grading_service": "ngc"
-      },
-      "metadata": {
-        "mint": "",
-        "weight_g": null,
-        "diameter_mm": null,
-        "obverse_desc": null,
-        "reverse_desc": null
-      }
-    },
-    {
-      "id": "coinarchives-b77f073d9329",
-      "source": "coinarchives",
-      "listing_type": "auction_realized",
-      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2842367&AucID=7438&Lot=24003&Val=b905b4582513f2aabaec134ae44c3cb9",
-      "title": "Heritage World Coin Auctions - Showcase Auction 61657, Lot 24003 \u2014 Ancients\nNORTHWEST GAUL. Carnutes. Ca. 3rd century BC. AV stater (20mm, 7.52 gm, 5h). NGC Choice Fine 5/5 - 3/5, brushed. Imitating types of Philip II of Macedon. Celticized head of Apollo right, with",
-      "description": "Ancients\nNORTHWEST GAUL. Carnutes. Ca. 3rd century BC. AV stater (20mm, 7.52 gm, 5h). NGC Choice Fine 5/5 - 3/5, brushed. Imitating types of Philip II of Macedon. Celticized head of Apollo right, with long, curly hair, and wearing a pendant earring / Charioteer driving biga right, kentron in left hand, reins in right; head facing below. BN Gaul 6445-6446.\n\nFrom the Bernard Gonze Collection.  www.HA.com/TexasAuctioneerLicenseNotice\n\nhttps://coins.ha.com/itm/ancients/celtic/northwest-gaul-carnut...",
-      "hammer_price_usd": 1300.0,
-      "currency_original": "USD",
-      "price_original": 1300.0,
-      "buyers_premium_included": false,
-      "sale_date": "2026-11-23",
-      "image_url": "https://media.coinarchives.com/371cd37e72b80bc1f597ed0cad880ee3/img/heritage/61657/image24003.jpg",
-      "ngc": {
-        "verified": false,
-        "cert_number": null,
-        "grade": "F",
-        "grade_numeric": null,
-        "strike_score": 5,
-        "surface_score": 3,
-        "details_grade": null,
-        "fine_style": false,
-        "certification_url": null,
-        "grading_service": "ngc"
-      },
-      "metadata": {
-        "mint": "",
-        "weight_g": null,
-        "diameter_mm": null,
-        "obverse_desc": null,
-        "reverse_desc": null
-      }
-    },
-    {
-      "id": "coinarchives-d3d3d3b67375",
-      "source": "coinarchives",
-      "listing_type": "auction_realized",
-      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2842372&AucID=7438&Lot=24008&Val=6e87f2db870b902f503e97fdbf06253f",
-      "title": "Heritage World Coin Auctions - Showcase Auction 61657, Lot 24008 \u2014 Ancients\nMACEDONIAN KINGDOM. Philip II (359-336 BC). AV stater (19mm, 8.61 gm, 1h). NGC Choice AU 5/5 - 3/5, brushed. Posthumous issue, Pella III, ca. 323/322-315 BC. Laureate head of Apollo right / \u03a6",
-      "description": "Ancients\nMACEDONIAN KINGDOM. Philip II (359-336 BC). AV stater (19mm, 8.61 gm, 1h). NGC Choice AU 5/5 - 3/5, brushed. Posthumous issue, Pella III, ca. 323/322-315 BC. Laureate head of Apollo right / \u03a6\u0399\u039b\u0399\u03a0\u03a0\u039f\u03a5, charioteer driving fast biga galloping right, kentron in outstretched right hand, reins in left; cantharus below horses. Le Rider pl. 57.\n\nFrom the Bernard Gonze Collection. Ex Gorny & Mosch, Auction 151 (9 October 2006), lot 136.\n\nPhilip II laid the foundation of the Macedonian Empire th...",
-      "hammer_price_usd": 7000.0,
-      "currency_original": "USD",
-      "price_original": 7000.0,
-      "buyers_premium_included": false,
-      "sale_date": "2026-11-23",
-      "image_url": "https://media.coinarchives.com/4776d53a7040486130089b9de97e4372/img/heritage/61657/image24008.jpg",
-      "ngc": {
-        "verified": false,
-        "cert_number": null,
-        "grade": "AU",
-        "grade_numeric": 5,
-        "strike_score": 5,
-        "surface_score": 3,
-        "details_grade": null,
-        "fine_style": false,
         "certification_url": null,
         "grading_service": "ngc"
       },
@@ -465,6 +399,39 @@
       }
     },
     {
+      "id": "coinarchives-d3d3d3b67375",
+      "source": "coinarchives",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2842372&AucID=7438&Lot=24008&Val=6e87f2db870b902f503e97fdbf06253f",
+      "title": "Heritage World Coin Auctions - Showcase Auction 61657, Lot 24008 \u2014 Ancients\nMACEDONIAN KINGDOM. Philip II (359-336 BC). AV stater (19mm, 8.61 gm, 1h). NGC Choice AU 5/5 - 3/5, brushed. Posthumous issue, Pella III, ca. 323/322-315 BC. Laureate head of Apollo right / \u03a6",
+      "description": "Ancients\nMACEDONIAN KINGDOM. Philip II (359-336 BC). AV stater (19mm, 8.61 gm, 1h). NGC Choice AU 5/5 - 3/5, brushed. Posthumous issue, Pella III, ca. 323/322-315 BC. Laureate head of Apollo right / \u03a6\u0399\u039b\u0399\u03a0\u03a0\u039f\u03a5, charioteer driving fast biga galloping right, kentron in outstretched right hand, reins in left; cantharus below horses. Le Rider pl. 57.\n\nFrom the Bernard Gonze Collection. Ex Gorny & Mosch, Auction 151 (9 October 2006), lot 136.\n\nPhilip II laid the foundation of the Macedonian Empire th...",
+      "hammer_price_usd": 7000.0,
+      "currency_original": "USD",
+      "price_original": 7000.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-11-23",
+      "image_url": "https://media.coinarchives.com/4776d53a7040486130089b9de97e4372/img/heritage/61657/image24008.jpg",
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "AU",
+        "grade_numeric": 5,
+        "strike_score": 5,
+        "surface_score": 3,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": "",
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
       "id": "coinarchives-2cee6402a4a4",
       "source": "coinarchives",
       "listing_type": "auction_realized",
@@ -484,6 +451,39 @@
         "grade_numeric": null,
         "strike_score": 5,
         "surface_score": 5,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": "",
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "coinarchives-b77f073d9329",
+      "source": "coinarchives",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2842367&AucID=7438&Lot=24003&Val=b905b4582513f2aabaec134ae44c3cb9",
+      "title": "Heritage World Coin Auctions - Showcase Auction 61657, Lot 24003 \u2014 Ancients\nNORTHWEST GAUL. Carnutes. Ca. 3rd century BC. AV stater (20mm, 7.52 gm, 5h). NGC Choice Fine 5/5 - 3/5, brushed. Imitating types of Philip II of Macedon. Celticized head of Apollo right, with",
+      "description": "Ancients\nNORTHWEST GAUL. Carnutes. Ca. 3rd century BC. AV stater (20mm, 7.52 gm, 5h). NGC Choice Fine 5/5 - 3/5, brushed. Imitating types of Philip II of Macedon. Celticized head of Apollo right, with long, curly hair, and wearing a pendant earring / Charioteer driving biga right, kentron in left hand, reins in right; head facing below. BN Gaul 6445-6446.\n\nFrom the Bernard Gonze Collection.  www.HA.com/TexasAuctioneerLicenseNotice\n\nhttps://coins.ha.com/itm/ancients/celtic/northwest-gaul-carnut...",
+      "hammer_price_usd": 1300.0,
+      "currency_original": "USD",
+      "price_original": 1300.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-11-23",
+      "image_url": "https://media.coinarchives.com/371cd37e72b80bc1f597ed0cad880ee3/img/heritage/61657/image24003.jpg",
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "F",
+        "grade_numeric": null,
+        "strike_score": 5,
+        "surface_score": 3,
         "details_grade": null,
         "fine_style": false,
         "certification_url": null,

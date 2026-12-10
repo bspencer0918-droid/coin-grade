@@ -19,15 +19,15 @@
   "median_price_usd": 2900.0,
   "last_sale_date": "2026-12-08",
   "grade_distribution": {
-    "XF": 46,
     "MS": 41,
+    "XF": 46,
     "F": 4,
     "AU": 51,
     "VF": 17,
     "G": 1,
     "VG": 1
   },
-  "thumbnail_url": "https://media.coinarchives.com/f2c5104f49a09f101a7548a595894112/img/heritage/61674/image24095.jpg",
+  "thumbnail_url": "https://media.coinarchives.com/e67e8110d5fee13c1374ec30aa9698cd/img/heritage/3136/image30016.jpg",
   "median_weight_g": null,
   "top_strike_score": 5,
   "top_surface_score": 4,
@@ -37,39 +37,6 @@
   "date_struck": null,
   "mint_mark": null,
   "sales": [
-    {
-      "id": "coinarchives-8c836f1db9c4",
-      "source": "coinarchives",
-      "listing_type": "auction_realized",
-      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2849381&AucID=7454&Lot=24095&Val=2c2b7b5709d20730e8c8c7da6774e2d6",
-      "title": "Heritage World Coin Auctions - Showcase Auction 61674, Lot 24095 \u2014 Ancients\nACHAEMENID PERSIA. Xerxes I-Darius II (ca. 5th century BC). AV daric (15mm, 8.35 gm). NGC Choice XF 5/5 - 3/5, scuffs. Lydo-Milesian standard, Sardes, ca. 485-420 BC. Persian king or hero, we",
-      "description": "Ancients\nACHAEMENID PERSIA. Xerxes I-Darius II (ca. 5th century BC). AV daric (15mm, 8.35 gm). NGC Choice XF 5/5 - 3/5, scuffs. Lydo-Milesian standard, Sardes, ca. 485-420 BC. Persian king or hero, wearing cidaris and candys, quiver over shoulder, in kneeling-running stance right, drapery in angular form from left knee to ground, right knee obscured by drapery, transverse spear in right hand, bow forward in left / Irregular rectangular incuse punch. Carradice Type IIIb, Group A/B. Sunrise 24. ...",
-      "hammer_price_usd": 2200.0,
-      "currency_original": "USD",
-      "price_original": 2200.0,
-      "buyers_premium_included": false,
-      "sale_date": "2026-12-08",
-      "image_url": "https://media.coinarchives.com/f2c5104f49a09f101a7548a595894112/img/heritage/61674/image24095.jpg",
-      "ngc": {
-        "verified": false,
-        "cert_number": null,
-        "grade": "XF",
-        "grade_numeric": 5,
-        "strike_score": 5,
-        "surface_score": 3,
-        "details_grade": null,
-        "fine_style": false,
-        "certification_url": null,
-        "grading_service": "ngc"
-      },
-      "metadata": {
-        "mint": "",
-        "weight_g": null,
-        "diameter_mm": null,
-        "obverse_desc": null,
-        "reverse_desc": null
-      }
-    },
     {
       "id": "coinarchives-57797df7e497",
       "source": "coinarchives",
@@ -92,6 +59,39 @@
         "surface_score": 4,
         "details_grade": null,
         "fine_style": true,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": "",
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "coinarchives-8c836f1db9c4",
+      "source": "coinarchives",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2849381&AucID=7454&Lot=24095&Val=2c2b7b5709d20730e8c8c7da6774e2d6",
+      "title": "Heritage World Coin Auctions - Showcase Auction 61674, Lot 24095 \u2014 Ancients\nACHAEMENID PERSIA. Xerxes I-Darius II (ca. 5th century BC). AV daric (15mm, 8.35 gm). NGC Choice XF 5/5 - 3/5, scuffs. Lydo-Milesian standard, Sardes, ca. 485-420 BC. Persian king or hero, we",
+      "description": "Ancients\nACHAEMENID PERSIA. Xerxes I-Darius II (ca. 5th century BC). AV daric (15mm, 8.35 gm). NGC Choice XF 5/5 - 3/5, scuffs. Lydo-Milesian standard, Sardes, ca. 485-420 BC. Persian king or hero, wearing cidaris and candys, quiver over shoulder, in kneeling-running stance right, drapery in angular form from left knee to ground, right knee obscured by drapery, transverse spear in right hand, bow forward in left / Irregular rectangular incuse punch. Carradice Type IIIb, Group A/B. Sunrise 24. ...",
+      "hammer_price_usd": 2200.0,
+      "currency_original": "USD",
+      "price_original": 2200.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-12-08",
+      "image_url": "https://media.coinarchives.com/f2c5104f49a09f101a7548a595894112/img/heritage/61674/image24095.jpg",
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "XF",
+        "grade_numeric": 5,
+        "strike_score": 5,
+        "surface_score": 3,
+        "details_grade": null,
+        "fine_style": false,
         "certification_url": null,
         "grading_service": "ngc"
       },

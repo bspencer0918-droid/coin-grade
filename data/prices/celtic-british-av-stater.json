@@ -19,13 +19,13 @@
   "median_price_usd": 1200.0,
   "last_sale_date": "2026-11-23",
   "grade_distribution": {
-    "XF": 35,
     "AU": 29,
+    "XF": 35,
     "MS": 5,
     "VF": 21,
     "F": 1
   },
-  "thumbnail_url": "https://media.coinarchives.com/99fbc767648a89379087766b10d3705e/img/heritage/61657/image24001.jpg",
+  "thumbnail_url": "https://media.coinarchives.com/9fd1b5bfcd57c0c284bc82a39f7facc5/img/heritage/61657/image24002.jpg",
   "median_weight_g": null,
   "top_strike_score": 5,
   "top_surface_score": 4,
@@ -35,39 +35,6 @@
   "date_struck": null,
   "mint_mark": null,
   "sales": [
-    {
-      "id": "coinarchives-27dc81280029",
-      "source": "coinarchives",
-      "listing_type": "auction_realized",
-      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2842365&AucID=7438&Lot=24001&Val=bf626991efbce9317bc2933c6f55e87a",
-      "title": "Heritage World Coin Auctions - Showcase Auction 61657, Lot 24001 \u2014 Ancients\nBRITAIN. Catuvellauni. Ca. 60-20 BC. AV stater (17mm, 5.63 gm, 11h). NGC Choice XF 5/5 - 3/5, brushed. Middle Whaddon Chase type. Crossed wreaths; opposed crescents in center / Horse gallopin",
-      "description": "Ancients\nBRITAIN. Catuvellauni. Ca. 60-20 BC. AV stater (17mm, 5.63 gm, 11h). NGC Choice XF 5/5 - 3/5, brushed. Middle Whaddon Chase type. Crossed wreaths; opposed crescents in center / Horse galloping right; wing motif above, wheel below, pellets around. ABC 2442.\n\nFrom the Bernard Gonze Collection.  www.HA.com/TexasAuctioneerLicenseNotice\n\nhttps://coins.ha.com/itm/ancients/celtic/britain-catuvellauni-ca-60-20-bc-av-stater-17mm-563-gm-11h-ngc-choice-xf-5-5-3-5-brushed/p/61657-11182.s?type=DA-...",
-      "hammer_price_usd": 3000.0,
-      "currency_original": "USD",
-      "price_original": 3000.0,
-      "buyers_premium_included": false,
-      "sale_date": "2026-11-23",
-      "image_url": "https://media.coinarchives.com/99fbc767648a89379087766b10d3705e/img/heritage/61657/image24001.jpg",
-      "ngc": {
-        "verified": false,
-        "cert_number": null,
-        "grade": "XF",
-        "grade_numeric": 5,
-        "strike_score": 5,
-        "surface_score": 3,
-        "details_grade": null,
-        "fine_style": false,
-        "certification_url": null,
-        "grading_service": "ngc"
-      },
-      "metadata": {
-        "mint": "",
-        "weight_g": null,
-        "diameter_mm": null,
-        "obverse_desc": null,
-        "reverse_desc": null
-      }
-    },
     {
       "id": "coinarchives-4d8b50e65c99",
       "source": "coinarchives",
@@ -88,6 +55,39 @@
         "grade_numeric": 5,
         "strike_score": 5,
         "surface_score": 4,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": "",
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "coinarchives-27dc81280029",
+      "source": "coinarchives",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2842365&AucID=7438&Lot=24001&Val=bf626991efbce9317bc2933c6f55e87a",
+      "title": "Heritage World Coin Auctions - Showcase Auction 61657, Lot 24001 \u2014 Ancients\nBRITAIN. Catuvellauni. Ca. 60-20 BC. AV stater (17mm, 5.63 gm, 11h). NGC Choice XF 5/5 - 3/5, brushed. Middle Whaddon Chase type. Crossed wreaths; opposed crescents in center / Horse gallopin",
+      "description": "Ancients\nBRITAIN. Catuvellauni. Ca. 60-20 BC. AV stater (17mm, 5.63 gm, 11h). NGC Choice XF 5/5 - 3/5, brushed. Middle Whaddon Chase type. Crossed wreaths; opposed crescents in center / Horse galloping right; wing motif above, wheel below, pellets around. ABC 2442.\n\nFrom the Bernard Gonze Collection.  www.HA.com/TexasAuctioneerLicenseNotice\n\nhttps://coins.ha.com/itm/ancients/celtic/britain-catuvellauni-ca-60-20-bc-av-stater-17mm-563-gm-11h-ngc-choice-xf-5-5-3-5-brushed/p/61657-11182.s?type=DA-...",
+      "hammer_price_usd": 3000.0,
+      "currency_original": "USD",
+      "price_original": 3000.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-11-23",
+      "image_url": "https://media.coinarchives.com/99fbc767648a89379087766b10d3705e/img/heritage/61657/image24001.jpg",
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "XF",
+        "grade_numeric": 5,
+        "strike_score": 5,
+        "surface_score": 3,
         "details_grade": null,
         "fine_style": false,
         "certification_url": null,

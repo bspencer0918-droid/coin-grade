@@ -19,12 +19,12 @@
   "median_price_usd": 2040.0,
   "last_sale_date": "2026-12-08",
   "grade_distribution": {
-    "VF": 9,
     "F": 1,
+    "VF": 9,
     "XF": 6,
     "AU": 2
   },
-  "thumbnail_url": "https://media.coinarchives.com/465b8cc74b6f9c8dcf9f143d8be2132c/img/heritage/61674/image24092.jpg",
+  "thumbnail_url": "https://media.coinarchives.com/1d190818e93df20cc083d357d4d06042/img/heritage/61674/image24094.jpg",
   "median_weight_g": null,
   "top_strike_score": 5,
   "top_surface_score": 3,
@@ -34,6 +34,72 @@
   "date_struck": null,
   "mint_mark": null,
   "sales": [
+    {
+      "id": "coinarchives-c2341fa0d045",
+      "source": "coinarchives",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2849380&AucID=7454&Lot=24094&Val=fa3d8e0990e47fd54447fe088f59c3e9",
+      "title": "Heritage World Coin Auctions - Showcase Auction 61674, Lot 24094 \u2014 Ancients\nACHAEMENID PERSIA. Darius I-Xerxes I (ca. 505-480 BC). AR siglos (15mm, 5.36 gm). NGC Fine 5/5 - 4/5. Sardes. Persian king or hero, wearing cidaris and candys, quiver over shoulder, in kneeli",
+      "description": "Ancients\nACHAEMENID PERSIA. Darius I-Xerxes I (ca. 505-480 BC). AR siglos (15mm, 5.36 gm). NGC Fine 5/5 - 4/5. Sardes. Persian king or hero, wearing cidaris and candys, quiver over shoulder, in kneeling-running stance right, drawing bow / Irregular rectangular incuse punch. Carradice Type II. Brindley 6. Klein 755. Sunrise 23.\n\nFrom the WCN Collection. Ex Deyo Collection (Classical Numismatic Group, Electronic Auction 266, 19 October 2011), lot 194.  www.HA.com/TexasAuctioneerLicenseNotice\n\nht...",
+      "hammer_price_usd": 280.0,
+      "currency_original": "USD",
+      "price_original": 280.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-12-08",
+      "image_url": "https://media.coinarchives.com/1d190818e93df20cc083d357d4d06042/img/heritage/61674/image24094.jpg",
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "F",
+        "grade_numeric": null,
+        "strike_score": 5,
+        "surface_score": 4,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": "",
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "coinarchives-5e6f90c4e847",
+      "source": "coinarchives",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2849384&AucID=7454&Lot=24098&Val=06a89722c65d0888973e5d9d826ccee3",
+      "title": "Heritage World Coin Auctions - Showcase Auction 61674, Lot 24098 \u2014 Ancients\nACHAEMENID PERSIA. Darius I-Xerxes II (ca. 5th century BC). AR siglos (18mm, 5.51 gm). NGC VF 5/5 - 3/5. Lydo-Milesian standard, Sardes, ca. 485-420 BC. Persian king or hero, wearing cidaris ",
+      "description": "Ancients\nACHAEMENID PERSIA. Darius I-Xerxes II (ca. 5th century BC). AR siglos (18mm, 5.51 gm). NGC VF 5/5 - 3/5. Lydo-Milesian standard, Sardes, ca. 485-420 BC. Persian king or hero, wearing cidaris and candys, quiver over shoulder, in kneeling-running stance right, drapery in angular form from left knee to ground, right knee obscured by drapery, transverse spear in right hand, bow forward in left / Irregular rectangular incuse punch. Carradice Type IIIb, Group A/B. Sunrise 25.\n\nFrom The LII ...",
+      "hammer_price_usd": 410.0,
+      "currency_original": "USD",
+      "price_original": 410.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-12-08",
+      "image_url": "https://media.coinarchives.com/0a7440e4b2df8af70a3f00ddf46dad6e/img/heritage/61674/image24098.jpg",
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "VF",
+        "grade_numeric": 5,
+        "strike_score": 5,
+        "surface_score": 3,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": "",
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
     {
       "id": "coinarchives-ef98711387b2",
       "source": "coinarchives",
@@ -101,39 +167,6 @@
       }
     },
     {
-      "id": "coinarchives-c2341fa0d045",
-      "source": "coinarchives",
-      "listing_type": "auction_realized",
-      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2849380&AucID=7454&Lot=24094&Val=fa3d8e0990e47fd54447fe088f59c3e9",
-      "title": "Heritage World Coin Auctions - Showcase Auction 61674, Lot 24094 \u2014 Ancients\nACHAEMENID PERSIA. Darius I-Xerxes I (ca. 505-480 BC). AR siglos (15mm, 5.36 gm). NGC Fine 5/5 - 4/5. Sardes. Persian king or hero, wearing cidaris and candys, quiver over shoulder, in kneeli",
-      "description": "Ancients\nACHAEMENID PERSIA. Darius I-Xerxes I (ca. 505-480 BC). AR siglos (15mm, 5.36 gm). NGC Fine 5/5 - 4/5. Sardes. Persian king or hero, wearing cidaris and candys, quiver over shoulder, in kneeling-running stance right, drawing bow / Irregular rectangular incuse punch. Carradice Type II. Brindley 6. Klein 755. Sunrise 23.\n\nFrom the WCN Collection. Ex Deyo Collection (Classical Numismatic Group, Electronic Auction 266, 19 October 2011), lot 194.  www.HA.com/TexasAuctioneerLicenseNotice\n\nht...",
-      "hammer_price_usd": 280.0,
-      "currency_original": "USD",
-      "price_original": 280.0,
-      "buyers_premium_included": false,
-      "sale_date": "2026-12-08",
-      "image_url": "https://media.coinarchives.com/1d190818e93df20cc083d357d4d06042/img/heritage/61674/image24094.jpg",
-      "ngc": {
-        "verified": false,
-        "cert_number": null,
-        "grade": "F",
-        "grade_numeric": null,
-        "strike_score": 5,
-        "surface_score": 4,
-        "details_grade": null,
-        "fine_style": false,
-        "certification_url": null,
-        "grading_service": "ngc"
-      },
-      "metadata": {
-        "mint": "",
-        "weight_g": null,
-        "diameter_mm": null,
-        "obverse_desc": null,
-        "reverse_desc": null
-      }
-    },
-    {
       "id": "coinarchives-78d6ebd3dc04",
       "source": "coinarchives",
       "listing_type": "auction_realized",
@@ -186,39 +219,6 @@
         "grade_numeric": 4,
         "strike_score": 4,
         "surface_score": 5,
-        "details_grade": null,
-        "fine_style": false,
-        "certification_url": null,
-        "grading_service": "ngc"
-      },
-      "metadata": {
-        "mint": "",
-        "weight_g": null,
-        "diameter_mm": null,
-        "obverse_desc": null,
-        "reverse_desc": null
-      }
-    },
-    {
-      "id": "coinarchives-5e6f90c4e847",
-      "source": "coinarchives",
-      "listing_type": "auction_realized",
-      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2849384&AucID=7454&Lot=24098&Val=06a89722c65d0888973e5d9d826ccee3",
-      "title": "Heritage World Coin Auctions - Showcase Auction 61674, Lot 24098 \u2014 Ancients\nACHAEMENID PERSIA. Darius I-Xerxes II (ca. 5th century BC). AR siglos (18mm, 5.51 gm). NGC VF 5/5 - 3/5. Lydo-Milesian standard, Sardes, ca. 485-420 BC. Persian king or hero, wearing cidaris ",
-      "description": "Ancients\nACHAEMENID PERSIA. Darius I-Xerxes II (ca. 5th century BC). AR siglos (18mm, 5.51 gm). NGC VF 5/5 - 3/5. Lydo-Milesian standard, Sardes, ca. 485-420 BC. Persian king or hero, wearing cidaris and candys, quiver over shoulder, in kneeling-running stance right, drapery in angular form from left knee to ground, right knee obscured by drapery, transverse spear in right hand, bow forward in left / Irregular rectangular incuse punch. Carradice Type IIIb, Group A/B. Sunrise 25.\n\nFrom The LII ...",
-      "hammer_price_usd": 410.0,
-      "currency_original": "USD",
-      "price_original": 410.0,
-      "buyers_premium_included": false,
-      "sale_date": "2026-12-08",
-      "image_url": "https://media.coinarchives.com/0a7440e4b2df8af70a3f00ddf46dad6e/img/heritage/61674/image24098.jpg",
-      "ngc": {
-        "verified": false,
-        "cert_number": null,
-        "grade": "VF",
-        "grade_numeric": 5,
-        "strike_score": 5,
-        "surface_score": 3,
         "details_grade": null,
         "fine_style": false,
         "certification_url": null,
