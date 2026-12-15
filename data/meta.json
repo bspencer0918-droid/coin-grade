@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-13T21:22:14.367983+00:00",
-  "next_update": "2026-12-13T06:00:00+00:00",
-  "total_listings": 62934,
+  "last_updated": "2026-12-15T00:48:39.610001+00:00",
+  "next_update": "2026-12-15T06:00:00+00:00",
+  "total_listings": 63167,
   "ngc_verified_count": 0,
-  "ngc_mentioned_count": 62934,
+  "ngc_mentioned_count": 63167,
   "schema_version": "1.2",
   "sources": {
     "cng": {
@@ -23,7 +23,7 @@
     },
     "sixbid": {
       "status": "ok",
-      "listings_scraped": 1779,
+      "listings_scraped": 1750,
       "last_error": null
     },
     "hjb": {
@@ -33,7 +33,7 @@
     },
     "coinarchives": {
       "status": "ok",
-      "listings_scraped": 1392,
+      "listings_scraped": 1522,
       "last_error": null
     },
     "stacksbowers": {

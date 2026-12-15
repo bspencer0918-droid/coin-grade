@@ -8,8 +8,8 @@
   "ruler_rarity": null,
   "denomination": "AR Quinarius",
   "metal": "silver",
-  "sale_count": 77,
-  "realized_count": 77,
+  "sale_count": 78,
+  "realized_count": 78,
   "fixed_price_count": 0,
   "ngc_verified_count": 0,
   "price_range_usd": {
@@ -17,16 +17,16 @@
     "max": 7200.0
   },
   "median_price_usd": 159.0,
-  "last_sale_date": "2026-06-14",
+  "last_sale_date": "2026-12-13",
   "grade_distribution": {
-    "XF": 19,
+    "XF": 20,
     "AU": 8,
     "VF": 35,
     "F": 10,
     "VG": 2,
     "MS": 3
   },
-  "thumbnail_url": "https://media.coinarchives.com/a8216755107a5aacd3a0244e9120d00d/img/heritage/61628/image25009.jpg",
+  "thumbnail_url": "https://media.coinarchives.com/fb1776618c0c11502f13aae60e6d92cc/img/heritage/61677/image25014.jpg",
   "median_weight_g": null,
   "top_strike_score": 5,
   "top_surface_score": 3,
@@ -36,6 +36,39 @@
   "date_struck": null,
   "mint_mark": null,
   "sales": [
+    {
+      "id": "coinarchives-00e11df9f326",
+      "source": "coinarchives",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2852950&AucID=7487&Lot=25014&Val=b0f3411030504495badc7608d0a91871",
+      "title": "Heritage World Coin Auctions - Showcase Auction 61677, Lot 25014 \u2014 Ancients\nAnonymous. After ca. 211 BC. AR quinarius (15mm, 1.97 gm, 1h). NGC Choice XF 5/5 - 3/5. Rome. Head of Roma right, wearing winged Attic helmet with griffin head crest, V behind / The Dioscuri ",
+      "description": "Ancients\nAnonymous. After ca. 211 BC. AR quinarius (15mm, 1.97 gm, 1h). NGC Choice XF 5/5 - 3/5. Rome. Head of Roma right, wearing winged Attic helmet with griffin head crest, V behind / The Dioscuri on horses prancing right, both holding couched spear in right hand and wearing pileus with star above; ROMA raised within linear frame below. Crawford 44/6.   www.HA.com/TexasAuctioneerLicenseNotice\n\nhttps://coins.ha.com/itm/ancients/roman-republic/anonymous-after-ca-211-bc-ar-quinarius-15mm-197-g...",
+      "hammer_price_usd": 380.0,
+      "currency_original": "USD",
+      "price_original": 380.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-12-13",
+      "image_url": "https://media.coinarchives.com/fb1776618c0c11502f13aae60e6d92cc/img/heritage/61677/image25014.jpg",
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "XF",
+        "grade_numeric": 5,
+        "strike_score": 5,
+        "surface_score": 3,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": "",
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
     {
       "id": "coinarchives-fa3c441c3276",
       "source": "coinarchives",

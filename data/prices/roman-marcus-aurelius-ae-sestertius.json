@@ -8,18 +8,18 @@
   "ruler_rarity": null,
   "denomination": "AE Sestertius",
   "metal": "bronze",
-  "sale_count": 81,
-  "realized_count": 81,
+  "sale_count": 82,
+  "realized_count": 82,
   "fixed_price_count": 0,
   "ngc_verified_count": 0,
   "price_range_usd": {
     "min": 84.0,
     "max": 4440.0
   },
-  "median_price_usd": 336.0,
-  "last_sale_date": "2026-10-22",
+  "median_price_usd": 330.0,
+  "last_sale_date": "2026-12-12",
   "grade_distribution": {
-    "XF": 21,
+    "XF": 22,
     "VF": 40,
     "AU": 9,
     "VG": 1,
@@ -27,7 +27,7 @@
   },
   "thumbnail_url": "https://media.coinarchives.com/e7841b40bc41e06a7302198a68be384d/img/heritage/61635/image23121.jpg",
   "median_weight_g": null,
-  "top_strike_score": 3,
+  "top_strike_score": 5,
   "top_surface_score": 2,
   "top_grade_numeric": null,
   "dominant_service": "ngc",
@@ -35,6 +35,39 @@
   "date_struck": null,
   "mint_mark": null,
   "sales": [
+    {
+      "id": "sixbid-68cb2cfeb5c5",
+      "source": "sixbid",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.sixbid.com/en/nihon-coin-auction/14281/ancient-roman/12689577/ancient-roman-marcus-aurelius-ad161-180",
+      "title": "ANCIENT ROMAN Marcus Aurelius (AD161-180) Brass Sestertius AD171 Rome Laureate Head of Marcus Aurelius right / Rev: \"COS III S-C\", Mars Advancing Carrying Spear and Trophy Sear-4966 RIC-992 32.89gm 31mm NGC XF Strike : 5/5 Surface : 2/5 scratches (8631268-006) Scratches Condition : VF",
+      "description": "Nihon Coin Auction | ['No. 63 Nihon Coin Auction']",
+      "hammer_price_usd": 94.18,
+      "currency_original": "USD",
+      "price_original": 94.18445,
+      "buyers_premium_included": false,
+      "sale_date": "2026-12-12",
+      "image_url": null,
+      "ngc": {
+        "verified": false,
+        "cert_number": "8631268-006",
+        "grade": "XF",
+        "grade_numeric": null,
+        "strike_score": 5,
+        "surface_score": 2,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": "https://www.ngccoin.com/certlookup/8631268006/",
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": null,
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
     {
       "id": "sixbid-ede6a52d3a0c",
       "source": "sixbid",

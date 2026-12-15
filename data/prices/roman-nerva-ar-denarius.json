@@ -8,8 +8,8 @@
   "ruler_rarity": null,
   "denomination": "AR Denarius",
   "metal": "silver",
-  "sale_count": 220,
-  "realized_count": 220,
+  "sale_count": 222,
+  "realized_count": 222,
   "fixed_price_count": 0,
   "ngc_verified_count": 0,
   "price_range_usd": {
@@ -17,17 +17,17 @@
     "max": 4400.0
   },
   "median_price_usd": 312.0,
-  "last_sale_date": "2026-10-04",
+  "last_sale_date": "2026-12-13",
   "grade_distribution": {
-    "XF": 52,
-    "VF": 101,
+    "VF": 102,
+    "XF": 53,
     "AU": 17,
     "MS": 1,
     "G": 1,
     "F": 47,
     "VG": 1
   },
-  "thumbnail_url": "https://media.coinarchives.com/3e30779eec03984bf10c046818e9b4f2/img/ponterio/238online/image44197.jpg",
+  "thumbnail_url": "https://media.coinarchives.com/fca0b149751e055e8249728b7735b0cc/img/heritage/61677/image25139.jpg",
   "median_weight_g": null,
   "top_strike_score": 5,
   "top_surface_score": 4,
@@ -37,39 +37,6 @@
   "date_struck": null,
   "mint_mark": null,
   "sales": [
-    {
-      "id": "sixbid-0771f08f5d4f",
-      "source": "sixbid",
-      "listing_type": "auction_realized",
-      "lot_url": "https://www.sixbid.com/en/heritage-auctions-inc/14062/ancients-roman-imperial/12476843/ancients-nerva-ad-96-98",
-      "title": "Ancients <br> Nerva (AD 96-98). AR denarius (18mm, 3.39 gm, 7h). NGC Choice XF 5/5 - 4/5. Rome, AD 97. IMP NERVA CAES AVG-P M TR P COS III P P, laureate head of Nerva right / AEQVITAS-AVGVST, Aequitas standing facing, head left, scales in outstretched right hand, cornucopia cradled in left arm. RIC II 13.   HID05401242017  \u00a9 2026 Heritage Auctions | All Rights Reserved www.HA.com/TexasAuctioneerLicenseNotice",
-      "description": "Heritage Auctions, Inc. | ['Auction #61658']",
-      "hammer_price_usd": 915.0,
-      "currency_original": "USD",
-      "price_original": 915.0,
-      "buyers_premium_included": false,
-      "sale_date": "2026-10-04",
-      "image_url": null,
-      "ngc": {
-        "verified": false,
-        "cert_number": null,
-        "grade": "XF",
-        "grade_numeric": 5,
-        "strike_score": 5,
-        "surface_score": 4,
-        "details_grade": null,
-        "fine_style": false,
-        "certification_url": null,
-        "grading_service": "ngc"
-      },
-      "metadata": {
-        "mint": null,
-        "weight_g": null,
-        "diameter_mm": null,
-        "obverse_desc": null,
-        "reverse_desc": null
-      }
-    },
     {
       "id": "sixbid-2818b510140a",
       "source": "sixbid",
@@ -97,6 +64,39 @@
       },
       "metadata": {
         "mint": null,
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "coinarchives-905ddf0b8c05",
+      "source": "coinarchives",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2853075&AucID=7487&Lot=25139&Val=313b4ffe1178260512f85d3d812a1979",
+      "title": "Heritage World Coin Auctions - Showcase Auction 61677, Lot 25139 \u2014 Ancients\nC. Vibius C. f. Pansa (ca. 90 BC). AR denarius (18mm, 3.96 gm, 12h). NGC Choice XF 4/5 - 4/5. Rome. PANSA, laureate head of Apollo right; uncertain control below chin / C\u2022VIBIVS\u2022C\u2022F, Minerva ",
+      "description": "Ancients\nC. Vibius C. f. Pansa (ca. 90 BC). AR denarius (18mm, 3.96 gm, 12h). NGC Choice XF 4/5 - 4/5. Rome. PANSA, laureate head of Apollo right; uncertain control below chin / C\u2022VIBIVS\u2022C\u2022F, Minerva driving quadriga galloping right, spear and reins in right hand, trophy over shoulder in left. Crawford 342/5b.   www.HA.com/TexasAuctioneerLicenseNotice\n\nhttps://coins.ha.com/itm/ancients/roman-republic/c-vibius-c-f-pansa-ca-90-bc-ar-denarius-18mm-396-gm-12h-ngc-choice-xf-4-5-4-5/p/61677-12013.s?...",
+      "hammer_price_usd": 300.0,
+      "currency_original": "USD",
+      "price_original": 300.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-12-13",
+      "image_url": "https://media.coinarchives.com/fca0b149751e055e8249728b7735b0cc/img/heritage/61677/image25139.jpg",
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "XF",
+        "grade_numeric": 4,
+        "strike_score": 4,
+        "surface_score": 4,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": "",
         "weight_g": null,
         "diameter_mm": null,
         "obverse_desc": null,
@@ -170,6 +170,39 @@
       }
     },
     {
+      "id": "coinarchives-6643fdb684e4",
+      "source": "coinarchives",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2853067&AucID=7487&Lot=25131&Val=c95c985caa8c1ac89c6fd6eb6c255753",
+      "title": "Heritage World Coin Auctions - Showcase Auction 61677, Lot 25131 \u2014 Ancients\nP. Licinius Nerva (ca. 113-112 BC). AR denarius (17mm, 3.93 gm, 4h). NGC Choice VF 4/5 - 5/5, flan flaw. Rome. ROMA, bust of Roma left wearing helmet decorated with plume on each side, spear ",
+      "description": "Ancients\nP. Licinius Nerva (ca. 113-112 BC). AR denarius (17mm, 3.93 gm, 4h). NGC Choice VF 4/5 - 5/5, flan flaw. Rome. ROMA, bust of Roma left wearing helmet decorated with plume on each side, spear in right hand over right shoulder, shield decorated with horseman motif on left arm; crescent above, XVI monogram (mark of value) in left field / P\u2022NERVA (NE ligate), voting scene: voter on left of pons receiving ballot from attendant below, a second voter on right depositing ballot in cista; bar ...",
+      "hammer_price_usd": 1000.0,
+      "currency_original": "USD",
+      "price_original": 1000.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-12-13",
+      "image_url": "https://media.coinarchives.com/761552d114dc3df6df3b336a205c9e5e/img/heritage/61677/image25131.jpg",
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "VF",
+        "grade_numeric": 4,
+        "strike_score": 4,
+        "surface_score": 5,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": "",
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
       "id": "coinarchives-8834693bda2f",
       "source": "coinarchives",
       "listing_type": "auction_realized",
@@ -196,6 +229,39 @@
       },
       "metadata": {
         "mint": "",
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "sixbid-0771f08f5d4f",
+      "source": "sixbid",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.sixbid.com/en/heritage-auctions-inc/14062/ancients-roman-imperial/12476843/ancients-nerva-ad-96-98",
+      "title": "Ancients <br> Nerva (AD 96-98). AR denarius (18mm, 3.39 gm, 7h). NGC Choice XF 5/5 - 4/5. Rome, AD 97. IMP NERVA CAES AVG-P M TR P COS III P P, laureate head of Nerva right / AEQVITAS-AVGVST, Aequitas standing facing, head left, scales in outstretched right hand, cornucopia cradled in left arm. RIC II 13.   HID05401242017  \u00a9 2026 Heritage Auctions | All Rights Reserved www.HA.com/TexasAuctioneerLicenseNotice",
+      "description": "Heritage Auctions, Inc. | ['Auction #61658']",
+      "hammer_price_usd": 915.0,
+      "currency_original": "USD",
+      "price_original": 915.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-10-04",
+      "image_url": null,
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "XF",
+        "grade_numeric": 5,
+        "strike_score": 5,
+        "surface_score": 4,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": null,
         "weight_g": null,
         "diameter_mm": null,
         "obverse_desc": null,

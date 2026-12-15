@@ -8,8 +8,8 @@
   "ruler_rarity": null,
   "denomination": "AR Denarius",
   "metal": "silver",
-  "sale_count": 1340,
-  "realized_count": 1340,
+  "sale_count": 1342,
+  "realized_count": 1342,
   "fixed_price_count": 0,
   "ngc_verified_count": 0,
   "price_range_usd": {
@@ -17,14 +17,14 @@
     "max": 33600.0
   },
   "median_price_usd": 504.0,
-  "last_sale_date": "2026-12-05",
+  "last_sale_date": "2026-12-13",
   "grade_distribution": {
-    "F": 168,
-    "VG": 41,
+    "F": 169,
     "XF": 399,
-    "VF": 496,
+    "VF": 497,
     "MS": 40,
     "AU": 193,
+    "VG": 41,
     "G": 3
   },
   "thumbnail_url": "https://media.coinarchives.com/66d5591eca26378c915e5ce4dea1a8b7/img/ponterio/cco_sep26/image73068.jpg",
@@ -58,39 +58,6 @@
         "strike_score": 5,
         "surface_score": 2,
         "details_grade": "Banker'S Mark",
-        "fine_style": false,
-        "certification_url": null,
-        "grading_service": "ngc"
-      },
-      "metadata": {
-        "mint": null,
-        "weight_g": null,
-        "diameter_mm": null,
-        "obverse_desc": null,
-        "reverse_desc": null
-      }
-    },
-    {
-      "id": "sixbid-8517a9722c58",
-      "source": "sixbid",
-      "listing_type": "auction_realized",
-      "lot_url": "https://www.sixbid.com/en/heritage-auctions-inc/13850/ancients-roman-republic/12278865/octavian-as-imperator-and-triumvir",
-      "title": "Octavian, as Imperator and Triumvir (43-33 BC). AR four\u00e9e denarius (18mm, 7h). NGC VG.  Ancient imitation of uncertain mint in Italy, 37 BC. IMP\u2022CAESAR-DIVI\u2022F\u2022III\u2022VIR\u2022ITER\u2022R\u2022P\u2022C, bare head of Octavian right, with short beard / COS\u2022ITER\u2022ET\u2022TER\u2022DESIG, priestly instruments: culullus, aspergillum, oenochoe, and lituus. Cf. Crawford 538/1 for prototype.   From the Eyeappealing Collection. Ex Heritage Auctions, Auction 232229 (20 July 2022), lot 63184.  Born on 23 September 63 BC into a wealthy plebeian family, Augustus, originally Gaius Octavius, was the grandnephew and posthumously adopted son of Julius Caesar. This inheritance set him on a collision course with Rome's political elite, leading to the formation of the Second Triumvirate with Marc Antony and Marcus Aemilius Lepidus. Their initial unity against Caesar's assassins eventually gave way to conflict, from which Augustus emerged as Rome's first true emperor after victories in key battles like Philippi and Actium. In 27 BC, he was honored with the title \"Augustus\" by the Senate, signaling the start of his reign and the Pax Romana, a golden era of peace, prosperity, and cultural flourishing that lasted over two centuries.   HID05401242017  \u00a9 2026 Heritage Auctions | All Rights Reserved www.HA.com/TexasAuctioneerLicenseNotice",
-      "description": "Heritage Auctions, Inc. | ['Auction #61628']",
-      "hammer_price_usd": 120.0,
-      "currency_original": "USD",
-      "price_original": 120.0,
-      "buyers_premium_included": false,
-      "sale_date": "2026-06-14",
-      "image_url": null,
-      "ngc": {
-        "verified": false,
-        "cert_number": null,
-        "grade": "VG",
-        "grade_numeric": null,
-        "strike_score": null,
-        "surface_score": null,
-        "details_grade": null,
         "fine_style": false,
         "certification_url": null,
         "grading_service": "ngc"
@@ -368,6 +335,39 @@
       }
     },
     {
+      "id": "coinarchives-4522e6afecc6",
+      "source": "coinarchives",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2853156&AucID=7487&Lot=25220&Val=89f91423f39101b31c0ed757159685ba",
+      "title": "Heritage World Coin Auctions - Showcase Auction 61677, Lot 25220 \u2014 Ancients\nOctavian, as Imperator (ca. 33-30 BC). AR denarius (19mm, 7h). NGC VF 5/5 - 3/5, bankers mark, brushed. Italian mint, ca. 30-29 BC. Laureate head of Apollo right, linear border / IMP CAESAR, ",
+      "description": "Ancients\nOctavian, as Imperator (ca. 33-30 BC). AR denarius (19mm, 7h). NGC VF 5/5 - 3/5, bankers mark, brushed. Italian mint, ca. 30-29 BC. Laureate head of Apollo right, linear border / IMP CAESAR, Octavian driving team of yoked oxen right. RIC I 272.\n\nFrom the WCN Collection. Ex Palladium Numismatics, private sale with dealer's tag included.\n\nBorn on 23 September 63 BC into a wealthy plebeian family, Augustus, originally Gaius Octavius, was the grandnephew and posthumously adopted son of Ju...",
+      "hammer_price_usd": 650.0,
+      "currency_original": "USD",
+      "price_original": 650.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-12-13",
+      "image_url": "https://media.coinarchives.com/feb1ef64d0c72cb2d252397633454123/img/heritage/61677/image25220.jpg",
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "VF",
+        "grade_numeric": 5,
+        "strike_score": 5,
+        "surface_score": 3,
+        "details_grade": "Bankers Mark",
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": "",
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
       "id": "coinarchives-095a8542828a",
       "source": "coinarchives",
       "listing_type": "auction_realized",
@@ -533,6 +533,39 @@
       }
     },
     {
+      "id": "coinarchives-12c3a9001578",
+      "source": "coinarchives",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2853157&AucID=7487&Lot=25221&Val=9db1482d3bf10a004fa30317cb915dc0",
+      "title": "Heritage World Coin Auctions - Showcase Auction 61677, Lot 25221 \u2014 Ancients\nOctavian, as Imperator (ca. 33-30 BC). AR denarius (19mm, 3.63 gm, 7h). NGC Choice Fine 4/5 - 2/5, scratches. Uncertain Italian mint (Rome or Brundisium?), ca. 30-29 BC. IMP, helmeted head of",
+      "description": "Ancients\nOctavian, as Imperator (ca. 33-30 BC). AR denarius (19mm, 3.63 gm, 7h). NGC Choice Fine 4/5 - 2/5, scratches. Uncertain Italian mint (Rome or Brundisium?), ca. 30-29 BC. IMP, helmeted head of Mars right / CAESAR, legend around shield decorated with eight-pointed star in center, lying on crossed spear and sword. RIC I 274 (ca. 29-27 BC).\n\nFrom the WCN Collection. Ex Munz Zentrum, private sale with dealer's tag included. \n\nBorn on 23 September 63 BC into a wealthy plebeian family, Augus...",
+      "hammer_price_usd": 440.0,
+      "currency_original": "USD",
+      "price_original": 440.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-12-13",
+      "image_url": "https://media.coinarchives.com/5f3f5da70f04d065a7aeef6b741c4319/img/heritage/61677/image25221.jpg",
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "F",
+        "grade_numeric": null,
+        "strike_score": 4,
+        "surface_score": 2,
+        "details_grade": "Scratche",
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": "",
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
       "id": "coinarchives-2f9b4689c39e",
       "source": "coinarchives",
       "listing_type": "auction_realized",
@@ -592,6 +625,39 @@
       },
       "metadata": {
         "mint": "",
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "sixbid-8517a9722c58",
+      "source": "sixbid",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.sixbid.com/en/heritage-auctions-inc/13850/ancients-roman-republic/12278865/octavian-as-imperator-and-triumvir",
+      "title": "Octavian, as Imperator and Triumvir (43-33 BC). AR four\u00e9e denarius (18mm, 7h). NGC VG.  Ancient imitation of uncertain mint in Italy, 37 BC. IMP\u2022CAESAR-DIVI\u2022F\u2022III\u2022VIR\u2022ITER\u2022R\u2022P\u2022C, bare head of Octavian right, with short beard / COS\u2022ITER\u2022ET\u2022TER\u2022DESIG, priestly instruments: culullus, aspergillum, oenochoe, and lituus. Cf. Crawford 538/1 for prototype.   From the Eyeappealing Collection. Ex Heritage Auctions, Auction 232229 (20 July 2022), lot 63184.  Born on 23 September 63 BC into a wealthy plebeian family, Augustus, originally Gaius Octavius, was the grandnephew and posthumously adopted son of Julius Caesar. This inheritance set him on a collision course with Rome's political elite, leading to the formation of the Second Triumvirate with Marc Antony and Marcus Aemilius Lepidus. Their initial unity against Caesar's assassins eventually gave way to conflict, from which Augustus emerged as Rome's first true emperor after victories in key battles like Philippi and Actium. In 27 BC, he was honored with the title \"Augustus\" by the Senate, signaling the start of his reign and the Pax Romana, a golden era of peace, prosperity, and cultural flourishing that lasted over two centuries.   HID05401242017  \u00a9 2026 Heritage Auctions | All Rights Reserved www.HA.com/TexasAuctioneerLicenseNotice",
+      "description": "Heritage Auctions, Inc. | ['Auction #61628']",
+      "hammer_price_usd": 120.0,
+      "currency_original": "USD",
+      "price_original": 120.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-06-14",
+      "image_url": null,
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "VG",
+        "grade_numeric": null,
+        "strike_score": null,
+        "surface_score": null,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": null,
         "weight_g": null,
         "diameter_mm": null,
         "obverse_desc": null,

@@ -35,39 +35,6 @@
   "mint_mark": null,
   "sales": [
     {
-      "id": "sixbid-8e23e60969f9",
-      "source": "sixbid",
-      "listing_type": "auction_realized",
-      "lot_url": "https://www.sixbid.com/en/heritage-auctions-inc/14068/ancients-byzantine/12477911/ancients-justin-ii-ad",
-      "title": "Ancients <br> Justin II (AD 565-578). AR quarter-siliqua (13mm, 0.74 gm, 6h). NGC Choice XF S 5/5 - 5/5. Ravenna. D N IVSTI-NVS PP AV, pearl-diademed, draped, and cuirassed bust of Justin II right, seen from front / Staurogram between two stars; all within wreath. Sear 412 (half-siliqua). Amber toning.   Ex Gadoury, Auction XIX (4 October 2025), lot 1302.   HID05401242017  \u00a9 2026 Heritage Auctions | All Rights Reserved www.HA.com/TexasAuctioneerLicenseNotice",
-      "description": "Heritage Auctions, Inc. | ['Auction #61659']",
-      "hammer_price_usd": 854.0,
-      "currency_original": "USD",
-      "price_original": 854.0,
-      "buyers_premium_included": false,
-      "sale_date": "2026-10-11",
-      "image_url": null,
-      "ngc": {
-        "verified": false,
-        "cert_number": null,
-        "grade": "XF",
-        "grade_numeric": null,
-        "strike_score": 5,
-        "surface_score": 5,
-        "details_grade": null,
-        "fine_style": false,
-        "certification_url": null,
-        "grading_service": "ngc"
-      },
-      "metadata": {
-        "mint": null,
-        "weight_g": null,
-        "diameter_mm": null,
-        "obverse_desc": null,
-        "reverse_desc": null
-      }
-    },
-    {
       "id": "coinarchives-a65600d8efdf",
       "source": "coinarchives",
       "listing_type": "auction_realized",
@@ -94,6 +61,39 @@
       },
       "metadata": {
         "mint": "",
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "sixbid-8e23e60969f9",
+      "source": "sixbid",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.sixbid.com/en/heritage-auctions-inc/14068/ancients-byzantine/12477911/ancients-justin-ii-ad",
+      "title": "Ancients <br> Justin II (AD 565-578). AR quarter-siliqua (13mm, 0.74 gm, 6h). NGC Choice XF S 5/5 - 5/5. Ravenna. D N IVSTI-NVS PP AV, pearl-diademed, draped, and cuirassed bust of Justin II right, seen from front / Staurogram between two stars; all within wreath. Sear 412 (half-siliqua). Amber toning.   Ex Gadoury, Auction XIX (4 October 2025), lot 1302.   HID05401242017  \u00a9 2026 Heritage Auctions | All Rights Reserved www.HA.com/TexasAuctioneerLicenseNotice",
+      "description": "Heritage Auctions, Inc. | ['Auction #61659']",
+      "hammer_price_usd": 854.0,
+      "currency_original": "USD",
+      "price_original": 854.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-10-11",
+      "image_url": null,
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "XF",
+        "grade_numeric": null,
+        "strike_score": 5,
+        "surface_score": 5,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": null,
         "weight_g": null,
         "diameter_mm": null,
         "obverse_desc": null,

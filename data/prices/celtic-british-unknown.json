@@ -31,7 +31,7 @@
   "median_weight_g": null,
   "top_strike_score": null,
   "top_surface_score": null,
-  "top_grade_numeric": 64,
+  "top_grade_numeric": null,
   "dominant_service": "ngc",
   "series": null,
   "date_struck": null,
@@ -2612,39 +2612,6 @@
       }
     },
     {
-      "id": "sixbid-abdcbd106274",
-      "source": "sixbid",
-      "listing_type": "auction_realized",
-      "lot_url": "https://www.sixbid.com/en/stacks-bowers-and-ponterio/14048/worldcoin-edward-vii-to-current/12463791/september-2026-world-premier-collectors",
-      "title": "September 2026 World Premier Collectors Choice Auction - Ancients, World Coins & Paper Money <br> GREAT BRITAIN. Quintet of Maundy Denominations (5 Pieces), 1902-13. London Mint. All NGC or PCGS Certified. <br> 1) 4 Pence, 1906. PCGS MS-64. S-3986; KM-798.<p></p><p>2) Penny, 1902. PCGS PROOFLIKE-63. S-3989; KM-795.</p><p></p><p>3) Penny, 1902. PCGS PROOFLIKE-58. S-3989; KM-795.</p><p></p><p>4) 4 Pence, 1913. PCGS MS-62. S-4017; KM-814.</p><p></p><p>5) 3 Pence, 1913. PCGS MS-62. S-4016; KM-813.</p>",
-      "description": "Stack\u2019s Bowers and Ponterio | ['September 2026 World Premier Collectors Choice Auction \u2013 Ancient, World Coins & Paper Money Schedule']",
-      "hammer_price_usd": 180.0,
-      "currency_original": "USD",
-      "price_original": 180.0,
-      "buyers_premium_included": false,
-      "sale_date": "2026-09-14",
-      "image_url": null,
-      "ngc": {
-        "verified": false,
-        "cert_number": null,
-        "grade": "MS",
-        "grade_numeric": 64,
-        "strike_score": null,
-        "surface_score": null,
-        "details_grade": null,
-        "fine_style": false,
-        "certification_url": null,
-        "grading_service": "pcgs"
-      },
-      "metadata": {
-        "mint": null,
-        "weight_g": null,
-        "diameter_mm": null,
-        "obverse_desc": null,
-        "reverse_desc": null
-      }
-    },
-    {
       "id": "sixbid-4949e30f0392",
       "source": "sixbid",
       "listing_type": "auction_realized",
@@ -2803,6 +2770,39 @@
       },
       "metadata": {
         "mint": "",
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "sixbid-abdcbd106274",
+      "source": "sixbid",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.sixbid.com/en/stacks-bowers-and-ponterio/14048/worldcoin-edward-vii-to-current/12463791/september-2026-world-premier-collectors",
+      "title": "September 2026 World Premier Collectors Choice Auction - Ancients, World Coins & Paper Money <br> GREAT BRITAIN. Quintet of Maundy Denominations (5 Pieces), 1902-13. London Mint. All NGC or PCGS Certified. <br> 1) 4 Pence, 1906. PCGS MS-64. S-3986; KM-798.<p></p><p>2) Penny, 1902. PCGS PROOFLIKE-63. S-3989; KM-795.</p><p></p><p>3) Penny, 1902. PCGS PROOFLIKE-58. S-3989; KM-795.</p><p></p><p>4) 4 Pence, 1913. PCGS MS-62. S-4017; KM-814.</p><p></p><p>5) 3 Pence, 1913. PCGS MS-62. S-4016; KM-813.</p>",
+      "description": "Stack\u2019s Bowers and Ponterio | ['September 2026 World Premier Collectors Choice Auction \u2013 Ancient, World Coins & Paper Money Schedule']",
+      "hammer_price_usd": 180.0,
+      "currency_original": "USD",
+      "price_original": 180.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-09-14",
+      "image_url": null,
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "MS",
+        "grade_numeric": 64,
+        "strike_score": null,
+        "surface_score": null,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "pcgs"
+      },
+      "metadata": {
+        "mint": null,
         "weight_g": null,
         "diameter_mm": null,
         "obverse_desc": null,

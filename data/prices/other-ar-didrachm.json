@@ -8,8 +8,8 @@
   "ruler_rarity": null,
   "denomination": "AR Didrachm",
   "metal": "silver",
-  "sale_count": 72,
-  "realized_count": 71,
+  "sale_count": 73,
+  "realized_count": 72,
   "fixed_price_count": 1,
   "ngc_verified_count": 0,
   "price_range_usd": {
@@ -17,20 +17,20 @@
     "max": 50400.0
   },
   "median_price_usd": 1680.0,
-  "last_sale_date": "2026-12-13",
+  "last_sale_date": "2026-12-15",
   "grade_distribution": {
     "VF": 11,
     "G": 2,
+    "XF": 15,
     "F": 1,
     "AU": 38,
-    "XF": 14,
     "MS": 6
   },
-  "thumbnail_url": "https://media.coinarchives.com/c49aebc5d07f7deeb850553edc7b8bcf/img/heritage/61674/image24154.jpg",
+  "thumbnail_url": "https://media.coinarchives.com/52eb161afc5b1e207eb40c202c9de0a0/img/heritage/61677/image25008.jpg",
   "median_weight_g": null,
   "top_strike_score": 4,
-  "top_surface_score": 2,
-  "top_grade_numeric": null,
+  "top_surface_score": 3,
+  "top_grade_numeric": 4,
   "dominant_service": "ngc",
   "series": null,
   "date_struck": null,
@@ -80,7 +80,7 @@
       "currency_original": "USD",
       "price_original": 975.0,
       "buyers_premium_included": false,
-      "sale_date": "2026-12-13",
+      "sale_date": "2026-12-15",
       "image_url": "https://images.hjbltd.com/ancient-coins/cc102921a.jpg",
       "ngc": {
         "verified": false,
@@ -92,6 +92,39 @@
         "details_grade": null,
         "fine_style": false,
         "certification_url": "https://www.ngccoin.com/certlookup/843240819/",
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": "",
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "coinarchives-9eacb4c64f91",
+      "source": "coinarchives",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2852944&AucID=7487&Lot=25008&Val=cb43c2f6a2ce34f20923cf6fb286d805",
+      "title": "Heritage World Coin Auctions - Showcase Auction 61677, Lot 25008 \u2014 Ancients\nAnonymous (ca. 225-214/212 BC). AR didrachm or quadrigatus (19mm, 6.54 gm, 12h). NGC Choice XF 4/5 - 3/5, brushed. Uncertain mint. Laureate janiform heads of the Dioscuri, dotted border / Jup",
+      "description": "Ancients\nAnonymous (ca. 225-214/212 BC). AR didrachm or quadrigatus (19mm, 6.54 gm, 12h). NGC Choice XF 4/5 - 3/5, brushed. Uncertain mint. Laureate janiform heads of the Dioscuri, dotted border / Jupiter, hurling thunderbolt with right hand, transverse scepter surmounted by lotus in left, in fast quadriga right driven by Victory; ROMA in relief in linear frame, all within linear border. Crawford 28/3.\n\nFrom the Sulla Collection. Ex Artemide, private sale with dealer's tag included.  www.HA.co...",
+      "hammer_price_usd": 1550.0,
+      "currency_original": "USD",
+      "price_original": 1550.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-12-13",
+      "image_url": "https://media.coinarchives.com/52eb161afc5b1e207eb40c202c9de0a0/img/heritage/61677/image25008.jpg",
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "XF",
+        "grade_numeric": 4,
+        "strike_score": 4,
+        "surface_score": 3,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
         "grading_service": "ngc"
       },
       "metadata": {

@@ -8,8 +8,8 @@
   "ruler_rarity": null,
   "denomination": "AR Denarius",
   "metal": "silver",
-  "sale_count": 164,
-  "realized_count": 164,
+  "sale_count": 165,
+  "realized_count": 165,
   "fixed_price_count": 0,
   "ngc_verified_count": 0,
   "price_range_usd": {
@@ -17,16 +17,16 @@
     "max": 32400.0
   },
   "median_price_usd": 336.0,
-  "last_sale_date": "2026-11-08",
+  "last_sale_date": "2026-12-13",
   "grade_distribution": {
     "F": 18,
     "VG": 4,
-    "XF": 47,
+    "XF": 48,
     "VF": 62,
     "AU": 29,
     "MS": 4
   },
-  "thumbnail_url": "https://media.coinarchives.com/9fa0edb6f497374b4af7f8cd846e9f3d/img/heritage/61605/image23054.jpg",
+  "thumbnail_url": "https://media.coinarchives.com/2401fd77e4cdb607be519e0c77edab20/img/heritage/61677/image25133.jpg",
   "median_weight_g": null,
   "top_strike_score": 4,
   "top_surface_score": 2,
@@ -162,6 +162,39 @@
       },
       "metadata": {
         "mint": null,
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "coinarchives-3e530b1c71f6",
+      "source": "coinarchives",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2853069&AucID=7487&Lot=25133&Val=f569d1b70f5a3ebb3e1ef193e7306217",
+      "title": "Heritage World Coin Auctions - Showcase Auction 61677, Lot 25133 \u2014 Ancients\nTitus Manlius Mancius, Appius Claudius Pulcher, and Q. Urbinius, moneyers (111-110 BC). AR denarius. NGC Choice XF. Rome. Head of Roma right, wearing pendant earring, beaded necklace, and win",
+      "description": "Ancients\nTitus Manlius Mancius, Appius Claudius Pulcher, and Q. Urbinius, moneyers (111-110 BC). AR denarius. NGC Choice XF. Rome. Head of Roma right, wearing pendant earring, beaded necklace, and winged helmet decorated with griffin crest; quadrangular device behind / T\u2022MAL\u2022AP\u2022CL\u2022Q\u2022VR (MAL and VR ligate), Victory driving unruly triga right, far horse looking left. Crawford 299/1b.\n\nEx Harlan J. Berk, Auction 164, lot 267.  www.HA.com/TexasAuctioneerLicenseNotice\n\nhttps://coins.ha.com/itm/anci...",
+      "hammer_price_usd": 420.0,
+      "currency_original": "USD",
+      "price_original": 420.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-12-13",
+      "image_url": "https://media.coinarchives.com/2401fd77e4cdb607be519e0c77edab20/img/heritage/61677/image25133.jpg",
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "XF",
+        "grade_numeric": null,
+        "strike_score": null,
+        "surface_score": null,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": "",
         "weight_g": null,
         "diameter_mm": null,
         "obverse_desc": null,
