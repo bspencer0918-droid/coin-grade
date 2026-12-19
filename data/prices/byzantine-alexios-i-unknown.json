@@ -234,39 +234,6 @@
       }
     },
     {
-      "id": "coinarchives-888ff7316996",
-      "source": "coinarchives",
-      "listing_type": "auction_realized",
-      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2847809&AucID=7453&Lot=21070&Val=bf8af2373cdb5519475a17d49a869a96",
-      "title": "Heritage World Coin Auctions - Showcase Auction 61664, Lot 21070 \u2014 Ancients\nAlexius III Angelus-Comnenus (AD 1195-1203). AV hyperpyron (29mm, 4.50 gm, 6h). NGC Choice AU 5/5 - 2/5, wrinkled, brushed, graffito. Constantinople. + K\u0404 RO-H\u0398CI, Christ standing facing on d",
-      "description": "Ancients\nAlexius III Angelus-Comnenus (AD 1195-1203). AV hyperpyron (29mm, 4.50 gm, 6h). NGC Choice AU 5/5 - 2/5, wrinkled, brushed, graffito. Constantinople. + K\u0404 RO-H\u0398CI, Christ standing facing on dias, wearing nimbus cruciger with five pellets in each arm, pallium and colobium, right hand raised in benediction, book of Gospels cradled in left; IC-XC (barred) across fields / A\u039b\u0404\u03a3I\u03c9 \u0394\u0404C\u03a0 O-[...], Alexius III standing facing (on left), bearded, wearing crown with pendilia, divitision, and chla...",
-      "hammer_price_usd": 800.0,
-      "currency_original": "USD",
-      "price_original": 800.0,
-      "buyers_premium_included": false,
-      "sale_date": "2026-11-30",
-      "image_url": "https://media.coinarchives.com/2d4f011923820ba29bd52a7ab89fdcef/img/heritage/61664/image21070.jpg",
-      "ngc": {
-        "verified": false,
-        "cert_number": null,
-        "grade": "AU",
-        "grade_numeric": 5,
-        "strike_score": 5,
-        "surface_score": 2,
-        "details_grade": "Graffito",
-        "fine_style": false,
-        "certification_url": null,
-        "grading_service": "ngc"
-      },
-      "metadata": {
-        "mint": "",
-        "weight_g": null,
-        "diameter_mm": null,
-        "obverse_desc": null,
-        "reverse_desc": null
-      }
-    },
-    {
       "id": "coinarchives-c5ef24c30c45",
       "source": "coinarchives",
       "listing_type": "auction_realized",
@@ -289,6 +256,39 @@
         "details_grade": null,
         "fine_style": false,
         "certification_url": "https://www.ngccoin.com/certlookup/8560324/",
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": "",
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "coinarchives-888ff7316996",
+      "source": "coinarchives",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2847809&AucID=7453&Lot=21070&Val=bf8af2373cdb5519475a17d49a869a96",
+      "title": "Heritage World Coin Auctions - Showcase Auction 61664, Lot 21070 \u2014 Ancients\nAlexius III Angelus-Comnenus (AD 1195-1203). AV hyperpyron (29mm, 4.50 gm, 6h). NGC Choice AU 5/5 - 2/5, wrinkled, brushed, graffito. Constantinople. + K\u0404 RO-H\u0398CI, Christ standing facing on d",
+      "description": "Ancients\nAlexius III Angelus-Comnenus (AD 1195-1203). AV hyperpyron (29mm, 4.50 gm, 6h). NGC Choice AU 5/5 - 2/5, wrinkled, brushed, graffito. Constantinople. + K\u0404 RO-H\u0398CI, Christ standing facing on dias, wearing nimbus cruciger with five pellets in each arm, pallium and colobium, right hand raised in benediction, book of Gospels cradled in left; IC-XC (barred) across fields / A\u039b\u0404\u03a3I\u03c9 \u0394\u0404C\u03a0 O-[...], Alexius III standing facing (on left), bearded, wearing crown with pendilia, divitision, and chla...",
+      "hammer_price_usd": 800.0,
+      "currency_original": "USD",
+      "price_original": 800.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-11-30",
+      "image_url": "https://media.coinarchives.com/2d4f011923820ba29bd52a7ab89fdcef/img/heritage/61664/image21070.jpg",
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "AU",
+        "grade_numeric": 5,
+        "strike_score": 5,
+        "surface_score": 2,
+        "details_grade": "Graffito",
+        "fine_style": false,
+        "certification_url": null,
         "grading_service": "ngc"
       },
       "metadata": {
