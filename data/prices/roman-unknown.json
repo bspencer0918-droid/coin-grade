@@ -4197,39 +4197,6 @@
       }
     },
     {
-      "id": "sixbid-cf5a01a5c86b",
-      "source": "sixbid",
-      "listing_type": "auction_realized",
-      "lot_url": "https://www.sixbid.com/en/coinsnb/13995/germany-coins/12411640/germany-electorate-of-bavaria-holy",
-      "title": "Germany Electorate of Bavaria Holy Roman Empire 1786 I.SCH 1 Thaler - Charles Theodore (Konventionstaler; 3rd portrait) \"NGC records \u2014 second finest graded.\" Silver (.833) Munich Mint 28.06g NGC MS 62  Hahn 346 KM 563.3 Wittelsbach 2347, 2362 Dav GT II 1965, 1965A Sch\u00f6n DM 128",
-      "description": "Coins Numismatic Barcelona | ['E-Auction 63']",
-      "hammer_price_usd": 780.08,
-      "currency_original": "USD",
-      "price_original": 780.081,
-      "buyers_premium_included": false,
-      "sale_date": "2026-08-27",
-      "image_url": null,
-      "ngc": {
-        "verified": false,
-        "cert_number": null,
-        "grade": "MS",
-        "grade_numeric": 62,
-        "strike_score": null,
-        "surface_score": null,
-        "details_grade": null,
-        "fine_style": false,
-        "certification_url": null,
-        "grading_service": "ngc"
-      },
-      "metadata": {
-        "mint": null,
-        "weight_g": null,
-        "diameter_mm": null,
-        "obverse_desc": null,
-        "reverse_desc": null
-      }
-    },
-    {
       "id": "sixbid-b447aee6bae9",
       "source": "sixbid",
       "listing_type": "auction_realized",
@@ -4313,6 +4280,39 @@
         "cert_number": null,
         "grade": "XF",
         "grade_numeric": 45,
+        "strike_score": null,
+        "surface_score": null,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": null,
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "sixbid-cf5a01a5c86b",
+      "source": "sixbid",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.sixbid.com/en/coinsnb/13995/germany-coins/12411640/germany-electorate-of-bavaria-holy",
+      "title": "Germany Electorate of Bavaria Holy Roman Empire 1786 I.SCH 1 Thaler - Charles Theodore (Konventionstaler; 3rd portrait) \"NGC records \u2014 second finest graded.\" Silver (.833) Munich Mint 28.06g NGC MS 62  Hahn 346 KM 563.3 Wittelsbach 2347, 2362 Dav GT II 1965, 1965A Sch\u00f6n DM 128",
+      "description": "Coins Numismatic Barcelona | ['E-Auction 63']",
+      "hammer_price_usd": 780.08,
+      "currency_original": "USD",
+      "price_original": 780.081,
+      "buyers_premium_included": false,
+      "sale_date": "2026-08-27",
+      "image_url": null,
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "MS",
+        "grade_numeric": 62,
         "strike_score": null,
         "surface_score": null,
         "details_grade": null,
