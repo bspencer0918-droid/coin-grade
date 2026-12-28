@@ -8,8 +8,8 @@
   "ruler_rarity": null,
   "denomination": "AV Aureus",
   "metal": "gold",
-  "sale_count": 129,
-  "realized_count": 129,
+  "sale_count": 131,
+  "realized_count": 131,
   "fixed_price_count": 0,
   "ngc_verified_count": 0,
   "price_range_usd": {
@@ -17,12 +17,12 @@
     "max": 47000.0
   },
   "median_price_usd": 5040.0,
-  "last_sale_date": "2026-09-01",
+  "last_sale_date": "2026-11-23",
   "grade_distribution": {
     "AU": 15,
+    "VF": 45,
+    "XF": 30,
     "MS": 12,
-    "VF": 44,
-    "XF": 29,
     "F": 29
   },
   "thumbnail_url": "https://media.coinarchives.com/56ca56ad7e66269ceb597bbb231b4bde/img/heritage/3135/image33051.jpg",
@@ -89,6 +89,72 @@
         "strike_score": 5,
         "surface_score": 3,
         "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": "",
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "coinarchives-adb58a4c4474",
+      "source": "coinarchives",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2835714&AucID=7406&Lot=31126&Val=0d4d193e417a332df16a31722e0b88ae",
+      "title": "Heritage World Coin Auctions - Dallas Signature Sale 3136, Lot 31126 \u2014 Ancients\nTrajan (AD 98-117). AV aureus (19mm, 7.24 gm, 7h). NGC VF 5/5 - 4/5. Rome, AD 103-107. IMP TRAIANO AVG GER DAC P M TR P, laureate, draped, and cuirassed bust of Trajan right, seen from behind",
+      "description": "Ancients\nTrajan (AD 98-117). AV aureus (19mm, 7.24 gm, 7h). NGC VF 5/5 - 4/5. Rome, AD 103-107. IMP TRAIANO AVG GER DAC P M TR P, laureate, draped, and cuirassed bust of Trajan right, seen from behind / COS V P P S P Q R OP-TIMO PRINC, Ceres standing facing, veiled head left, two grain ears in lowered right hand, grounded long torch in left. Calic\u00f3 996a. RIC II 109 var. (bust type). \n\nMarcus Ulpius Trajanus, better known as Trajan, carved his name in history as one of ancient Rome's most illus...",
+      "hammer_price_usd": 5500.0,
+      "currency_original": "USD",
+      "price_original": 5500.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-11-05",
+      "image_url": "https://media.coinarchives.com/f70b78fd8fb772d25993e25f1dbde84c/img/heritage/3136/image31126.jpg",
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "VF",
+        "grade_numeric": 5,
+        "strike_score": 5,
+        "surface_score": 4,
+        "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": "",
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "coinarchives-107fc9e2d526",
+      "source": "coinarchives",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2842482&AucID=7438&Lot=24118&Val=c3fd5a521d6fafb2f4a29ab0d875d807",
+      "title": "Heritage World Coin Auctions - Showcase Auction 61657, Lot 24118 \u2014 Ancients\nTrajan (AD 98-117). AV aureus (20mm, 7.35 gm, 7h). NGC Choice XF 5/5 - 2/5, scratches, brushed. Rome, AD 113-114. IMP TRAIANO AVG GER DAC P M TR P COS VI P P, laureate, draped, and cuirassed ",
+      "description": "Ancients\nTrajan (AD 98-117). AV aureus (20mm, 7.35 gm, 7h). NGC Choice XF 5/5 - 2/5, scratches, brushed. Rome, AD 113-114. IMP TRAIANO AVG GER DAC P M TR P COS VI P P, laureate, draped, and cuirassed bust of Trajan right, seen from behind / S\u2022P\u2022Q\u2022R\u2022OPTIMO PRINCIPI, Genius (or Bonus Eventus) standing facing, head left, nude, with patera in outstretched right hand, grain ears in lowered left hand. Calic\u00f3 1092. RIC II 275 (bust type).\n\nFrom the Bernard Gonze Collection.\n\nMarcus Ulpius Trajanus, b...",
+      "hammer_price_usd": 7750.0,
+      "currency_original": "USD",
+      "price_original": 7750.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-11-23",
+      "image_url": "https://media.coinarchives.com/f445210c0b825e353495a704a939477a/img/heritage/61657/image24118.jpg",
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "XF",
+        "grade_numeric": 5,
+        "strike_score": 5,
+        "surface_score": 2,
+        "details_grade": "Scratche",
         "fine_style": false,
         "certification_url": null,
         "grading_service": "ngc"

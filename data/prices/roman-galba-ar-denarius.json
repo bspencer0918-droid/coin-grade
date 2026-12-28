@@ -8,20 +8,20 @@
   "ruler_rarity": "scarce",
   "denomination": "AR Denarius",
   "metal": "silver",
-  "sale_count": 122,
-  "realized_count": 121,
+  "sale_count": 123,
+  "realized_count": 122,
   "fixed_price_count": 1,
   "ngc_verified_count": 0,
   "price_range_usd": {
     "min": 104.0,
-    "max": 5040.0
+    "max": 7500.0
   },
   "median_price_usd": 528.0,
-  "last_sale_date": "2026-12-27",
+  "last_sale_date": "2026-12-28",
   "grade_distribution": {
     "P": 1,
     "VF": 50,
-    "XF": 19,
+    "XF": 20,
     "MS": 2,
     "AU": 7,
     "F": 28,
@@ -31,7 +31,7 @@
   "thumbnail_url": "https://media.coinarchives.com/1754d4fd7cc4434a2aec720d34bc02b2/img/ponterio/238/image41191.jpg",
   "median_weight_g": null,
   "top_strike_score": 5,
-  "top_surface_score": 3,
+  "top_surface_score": 4,
   "top_grade_numeric": 5,
   "dominant_service": "ngc",
   "series": null,
@@ -49,7 +49,7 @@
       "currency_original": "USD",
       "price_original": 1250.0,
       "buyers_premium_included": false,
-      "sale_date": "2026-12-27",
+      "sale_date": "2026-12-28",
       "image_url": "https://images.hjbltd.com/ancient-coins/cc108499a.jpg",
       "ngc": {
         "verified": false,
@@ -93,6 +93,39 @@
         "surface_score": 4,
         "details_grade": null,
         "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": "",
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "coinarchives-864fa06c5983",
+      "source": "coinarchives",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2835711&AucID=7406&Lot=31123&Val=b9be2b3831e61c45486446e068c5ede2",
+      "title": "Heritage World Coin Auctions - Dallas Signature Sale 3136, Lot 31123 \u2014 Ancients\nGalba (AD 68-69). AR denarius (18mm, 3.33 gm, 6h). NGC XF 5/5 - 4/5, Fine Style. Rome, July AD 68-January AD 69. IMP SER GALBA AVG, bare head of Galba right / S P Q R / OB / C S, legend in th",
+      "description": "Ancients\nGalba (AD 68-69). AR denarius (18mm, 3.33 gm, 6h). NGC XF 5/5 - 4/5, Fine Style. Rome, July AD 68-January AD 69. IMP SER GALBA AVG, bare head of Galba right / S P Q R / OB / C S, legend in three lines within oak-wreath. RIC I 167.\n\nEx Heritage Auctions, Auction 3082 (21 January 2020), lot 33225.\n\nServius Sulpicius Galba was born in 3 BC, and early on displayed a gift for cultivating the right friends. During his early manhood, he enjoyed the favor of the emperors Augustus, Tiberius, a...",
+      "hammer_price_usd": 7500.0,
+      "currency_original": "USD",
+      "price_original": 7500.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-11-05",
+      "image_url": "https://media.coinarchives.com/8326b162ba992216f125cf50f5a79990/img/heritage/3136/image31123.jpg",
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "XF",
+        "grade_numeric": 5,
+        "strike_score": 5,
+        "surface_score": 4,
+        "details_grade": null,
+        "fine_style": true,
         "certification_url": null,
         "grading_service": "ngc"
       },

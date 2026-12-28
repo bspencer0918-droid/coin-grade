@@ -8,8 +8,8 @@
   "ruler_rarity": null,
   "denomination": "AR Denarius",
   "metal": "silver",
-  "sale_count": 533,
-  "realized_count": 533,
+  "sale_count": 534,
+  "realized_count": 534,
   "fixed_price_count": 0,
   "ngc_verified_count": 0,
   "price_range_usd": {
@@ -17,12 +17,12 @@
     "max": 214233.73
   },
   "median_price_usd": 600.0,
-  "last_sale_date": "2026-11-16",
+  "last_sale_date": "2026-12-13",
   "grade_distribution": {
     "AU": 63,
     "XF": 103,
     "VF": 200,
-    "F": 108,
+    "F": 109,
     "MS": 7,
     "VG": 39,
     "G": 9,
@@ -257,6 +257,39 @@
         "strike_score": 5,
         "surface_score": 4,
         "details_grade": null,
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": "",
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "coinarchives-85983df30140",
+      "source": "coinarchives",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2853125&AucID=7487&Lot=25189&Val=396a0c01fae9ee7c886c8176f3d7dd5a",
+      "title": "Heritage World Coin Auctions - Showcase Auction 61677, Lot 25189 \u2014 Ancients\nMarc Antony and Octavian, as Imperators and Triumvirs (43-33 BC). AR denarius (19mm, 3.34 gm, 9h). NGC Choice Fine 5/5 - 2/5, bent, scratches, edge chips. Military mint traveling with Antony ",
+      "description": "Ancients\nMarc Antony and Octavian, as Imperators and Triumvirs (43-33 BC). AR denarius (19mm, 3.34 gm, 9h). NGC Choice Fine 5/5 - 2/5, bent, scratches, edge chips. Military mint traveling with Antony in Ephesus(?), ca. 40-39 BC. M\u2022ANTON\u2022IMP\u2022III\u2022VIR\u2022R\u2022P\u2022C\u2022AVG, bare head of Marc Antony right / CAESAR\u2022IMP\u2022PONT\u2022III\u2022VIR\u2022R\u2022P\u2022C\u2022, bare head of Octavian right. Crawford 528/3.\n\nFollowing the murder of Julius Caesar, power fell into the hands of Marc Antony, Caesar's loyal lieutenant and commander of cav...",
+      "hammer_price_usd": 600.0,
+      "currency_original": "USD",
+      "price_original": 600.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-12-13",
+      "image_url": "https://media.coinarchives.com/bddc58be7806e766fb4e2e7f5eb94552/img/heritage/61677/image25189.jpg",
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "F",
+        "grade_numeric": null,
+        "strike_score": 5,
+        "surface_score": 2,
+        "details_grade": "Scratche",
         "fine_style": false,
         "certification_url": null,
         "grading_service": "ngc"

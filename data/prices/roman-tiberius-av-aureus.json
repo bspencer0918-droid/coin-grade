@@ -138,39 +138,6 @@
       }
     },
     {
-      "id": "coinarchives-d134417d1e79",
-      "source": "coinarchives",
-      "listing_type": "auction_realized",
-      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2809646&AucID=7317&Lot=51&Val=457e1740c34d2d23efe2361a6e3f7d04",
-      "title": "Stephen Album Rare Coins - Auction 56, Lot 51 \u2014 ROMAN EMPIRE: Tiberius, 14-37 AD, AV aureus (7.59g), Lugdunum, RIC-29, laureate head right, TI CAESAR DIVI AVG F AVGVSTVS // Livia, as Pax, seated right, holding branch and inverted spear, single line",
-      "description": "ROMAN EMPIRE: Tiberius, 14-37 AD, AV aureus (7.59g), Lugdunum, RIC-29, laureate head right, TI CAESAR DIVI AVG F AVGVSTVS // Livia, as Pax, seated right, holding branch and inverted spear, single line below chair, PONTIF MAXIM, graffiti on obverse, Strike 5/5, Surface 2/5, NGC graded Fine.\n\nEstimate: 1500-2000 USD...",
-      "hammer_price_usd": 4250.0,
-      "currency_original": "USD",
-      "price_original": 4250.0,
-      "buyers_premium_included": false,
-      "sale_date": "2026-09-17",
-      "image_url": "https://media.coinarchives.com/70831dc7712a59e2ca234d3dc64481f2/img/album/056/image00051.jpg",
-      "ngc": {
-        "verified": false,
-        "cert_number": null,
-        "grade": "G",
-        "grade_numeric": null,
-        "strike_score": 5,
-        "surface_score": 2,
-        "details_grade": null,
-        "fine_style": false,
-        "certification_url": null,
-        "grading_service": "ngc"
-      },
-      "metadata": {
-        "mint": "",
-        "weight_g": null,
-        "diameter_mm": null,
-        "obverse_desc": null,
-        "reverse_desc": null
-      }
-    },
-    {
       "id": "coinarchives-5b8d54e1ecbd",
       "source": "coinarchives",
       "listing_type": "auction_realized",
@@ -356,6 +323,39 @@
         "strike_score": 4,
         "surface_score": 4,
         "details_grade": "Test Cut",
+        "fine_style": false,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": "",
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "coinarchives-d134417d1e79",
+      "source": "coinarchives",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2809646&AucID=7317&Lot=51&Val=457e1740c34d2d23efe2361a6e3f7d04",
+      "title": "Stephen Album Rare Coins - Auction 56, Lot 51 \u2014 ROMAN EMPIRE: Tiberius, 14-37 AD, AV aureus (7.59g), Lugdunum, RIC-29, laureate head right, TI CAESAR DIVI AVG F AVGVSTVS // Livia, as Pax, seated right, holding branch and inverted spear, single line",
+      "description": "ROMAN EMPIRE: Tiberius, 14-37 AD, AV aureus (7.59g), Lugdunum, RIC-29, laureate head right, TI CAESAR DIVI AVG F AVGVSTVS // Livia, as Pax, seated right, holding branch and inverted spear, single line below chair, PONTIF MAXIM, graffiti on obverse, Strike 5/5, Surface 2/5, NGC graded Fine.\n\nEstimate: 1500-2000 USD...",
+      "hammer_price_usd": 4250.0,
+      "currency_original": "USD",
+      "price_original": 4250.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-09-17",
+      "image_url": "https://media.coinarchives.com/70831dc7712a59e2ca234d3dc64481f2/img/album/056/image00051.jpg",
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "G",
+        "grade_numeric": null,
+        "strike_score": 5,
+        "surface_score": 2,
+        "details_grade": null,
         "fine_style": false,
         "certification_url": null,
         "grading_service": "ngc"
