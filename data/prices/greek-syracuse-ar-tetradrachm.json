@@ -17,13 +17,13 @@
     "max": 90000.0
   },
   "median_price_usd": 4320.0,
-  "last_sale_date": "2027-01-01",
+  "last_sale_date": "2027-01-02",
   "grade_distribution": {
     "XF": 51,
     "P": 1,
+    "VF": 26,
     "F": 1,
     "AU": 30,
-    "VF": 26,
     "MS": 8
   },
   "thumbnail_url": "https://media.coinarchives.com/d971f2e16f9aa9675da1f5aa64261917/img/heritage/3135/image34009.jpg",
@@ -146,7 +146,7 @@
       "currency_original": "USD",
       "price_original": 2150.0,
       "buyers_premium_included": false,
-      "sale_date": "2027-01-01",
+      "sale_date": "2027-01-02",
       "image_url": "https://images.hjbltd.com/ancient-coins/cc120175a.jpg",
       "ngc": {
         "verified": false,
@@ -190,6 +190,39 @@
         "surface_score": 3,
         "details_grade": null,
         "fine_style": true,
+        "certification_url": null,
+        "grading_service": "ngc"
+      },
+      "metadata": {
+        "mint": "",
+        "weight_g": null,
+        "diameter_mm": null,
+        "obverse_desc": null,
+        "reverse_desc": null
+      }
+    },
+    {
+      "id": "coinarchives-10e15b3e9642",
+      "source": "coinarchives",
+      "listing_type": "auction_realized",
+      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2801384&AucID=7288&Lot=22025&Val=8ed6e1d539897c7f489a735a2505d21d",
+      "title": "Heritage World Coin Auctions - Showcase Auction 61649, Lot 22025 \u2014 Ancients\nSICILY. Syracuse. Agathocles (317-289 BC). AR tetradrachm (28mm, 17.00 gm, 1h). NGC VF 5/5 - 4/5. Ca. 310-306/305 BC. KOPA\u03a3, head of Kore-Persephone right, wreathed with grain, wearing single",
+      "description": "Ancients\nSICILY. Syracuse. Agathocles (317-289 BC). AR tetradrachm (28mm, 17.00 gm, 1h). NGC VF 5/5 - 4/5. Ca. 310-306/305 BC. KOPA\u03a3, head of Kore-Persephone right, wreathed with grain, wearing single pendant earring and necklace; dotted border / A\u0393A\u0398OK\u039bEIO\u03a3, Nike standing facing, head right, hammer in lowered right hand, nail in raised left, about to attach helmet to trophy at right; triskeles in lower left field, dotted border. SNG ANS 679. HGC 2, 1536. \n\nFrom the LII Collection of Historica...",
+      "hammer_price_usd": 2000.0,
+      "currency_original": "USD",
+      "price_original": 2000.0,
+      "buyers_premium_included": false,
+      "sale_date": "2026-09-08",
+      "image_url": "https://media.coinarchives.com/6516abbe6672ccc83bcd9fa53c742855/img/heritage/61649/image22025.jpg",
+      "ngc": {
+        "verified": false,
+        "cert_number": null,
+        "grade": "VF",
+        "grade_numeric": 5,
+        "strike_score": 5,
+        "surface_score": 4,
+        "details_grade": null,
+        "fine_style": false,
         "certification_url": null,
         "grading_service": "ngc"
       },
@@ -254,39 +287,6 @@
         "grade_numeric": 4,
         "strike_score": 4,
         "surface_score": 5,
-        "details_grade": null,
-        "fine_style": false,
-        "certification_url": null,
-        "grading_service": "ngc"
-      },
-      "metadata": {
-        "mint": "",
-        "weight_g": null,
-        "diameter_mm": null,
-        "obverse_desc": null,
-        "reverse_desc": null
-      }
-    },
-    {
-      "id": "coinarchives-10e15b3e9642",
-      "source": "coinarchives",
-      "listing_type": "auction_realized",
-      "lot_url": "https://www.coinarchives.com/a/lotviewer.php?LotID=2801384&AucID=7288&Lot=22025&Val=8ed6e1d539897c7f489a735a2505d21d",
-      "title": "Heritage World Coin Auctions - Showcase Auction 61649, Lot 22025 \u2014 Ancients\nSICILY. Syracuse. Agathocles (317-289 BC). AR tetradrachm (28mm, 17.00 gm, 1h). NGC VF 5/5 - 4/5. Ca. 310-306/305 BC. KOPA\u03a3, head of Kore-Persephone right, wreathed with grain, wearing single",
-      "description": "Ancients\nSICILY. Syracuse. Agathocles (317-289 BC). AR tetradrachm (28mm, 17.00 gm, 1h). NGC VF 5/5 - 4/5. Ca. 310-306/305 BC. KOPA\u03a3, head of Kore-Persephone right, wreathed with grain, wearing single pendant earring and necklace; dotted border / A\u0393A\u0398OK\u039bEIO\u03a3, Nike standing facing, head right, hammer in lowered right hand, nail in raised left, about to attach helmet to trophy at right; triskeles in lower left field, dotted border. SNG ANS 679. HGC 2, 1536. \n\nFrom the LII Collection of Historica...",
-      "hammer_price_usd": 2000.0,
-      "currency_original": "USD",
-      "price_original": 2000.0,
-      "buyers_premium_included": false,
-      "sale_date": "2026-09-08",
-      "image_url": "https://media.coinarchives.com/6516abbe6672ccc83bcd9fa53c742855/img/heritage/61649/image22025.jpg",
-      "ngc": {
-        "verified": false,
-        "cert_number": null,
-        "grade": "VF",
-        "grade_numeric": 5,
-        "strike_score": 5,
-        "surface_score": 4,
         "details_grade": null,
         "fine_style": false,
         "certification_url": null,
